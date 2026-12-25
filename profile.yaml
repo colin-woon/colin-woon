@@ -395,7 +395,7 @@ projects:
     end_date: "2025"
     category: "Data Governance & Analytics"
     award: "42 × AmBank HackLab — Top 5 Finalist"
-    repo_url: "https://github.com/colin-woon"
+    repo_url: "https://github.com/colin-woon/ambank_hackathon_2025"
     show_on_linkedin: true
     show_on_portfolio: true
     featured_on_github: true

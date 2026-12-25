@@ -14,7 +14,7 @@
 
 - **[Brain2 — Cross-AI Remote MCP Server](https://github.com/colin-woon/brain2)** (`TypeScript, Cloudflare Workers, Cloudflare D1 (SQLite FTS5), OAuth 2.0`) — Live personal remote MCP memory server deployed on Cloudflare Workers with D1 (SQLite), used daily across Claude, ChatGPT, and Gemini.
 - **[ft_transcendence — 42 Overflow](https://github.com/colin-woon/7.0_ft_transcendence)** (`Go, Next.js, React, TypeScript`) — 42 Core Program capstone (125/100): a secure social and Q&A platform for the 42 Network.
-- **[AmDash — Data Quality Stewardship Platform](https://github.com/colin-woon)** (`Next.js, FastAPI, Firebase, Vector Search`) — Data quality issue tracking platform built for data stewardship teams, featuring an analytics dashboard, root cause analysis workflows, and vector-based duplicate detection to surface recurring data defects.
+- **[AmDash — Data Quality Stewardship Platform](https://github.com/colin-woon/ambank_hackathon_2025)** (`Next.js, FastAPI, Firebase, Vector Search`) — Data quality issue tracking platform built for data stewardship teams, featuring an analytics dashboard, root cause analysis workflows, and vector-based duplicate detection to surface recurring data defects.
 - **[QuantumBaes — Quantum-Hybrid Deepfake Audio Detector](https://github.com/colin-woon)** (`PyTorch, PennyLane, Flask, React`) — Quantum-hybrid AI model for deepfake audio detection built in 24 hours; won Regional Champion at UST Malaysia D3CODE and advanced to the Global Finals.
 
 <h2 align="center">Techs I Use ⚒️</h2>
