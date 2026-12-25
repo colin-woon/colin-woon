@@ -1,35 +1,48 @@
-## Hi there, welcome to my github! 👋
+<!-- Auto-generated from profile.yaml via scripts/render_profile.py. Do not edit directly. -->
 
-###
+## Hi there, I'm Colin! 👋
 
-- 🔭 I’ve completed the **42 Core Program (Competency in Computer Science)**!
-- 🌱 I’m currently learning **Data Engineering through Data Engineering ZoomCamp**
-- 😄 Pronouns: **He/Him**
-- ⚡ Fun fact: **I'm a swimming coach 🏊 and also a ex-barista ☕**
+**Engineer's depth, business operator's instincts.**
 
-<h1 align="center">Techs I Use ⚒️</h1>
+- 💼 **Positioning:** IT × Business | Data & Solutions Engineer (D365 ERP Migration & Analytics) | 42KL Graduate | 5× Hackathon Podium | Ex-F&B Ops
+- 🎓 **Education:** 42 Kuala Lumpur Core Program Graduate · Incoming BIT (Hons) Business Analytics @ Open University Malaysia (Jan 2027)
+- 🌐 **Portfolio:** [colin-woon.github.io/portfolio-website](https://colin-woon.github.io/portfolio-website) · **LinkedIn:** [linkedin.com/in/colin-woon](https://www.linkedin.com/in/colin-woon) · **Full Profile:** [`profile.md`](./profile.md)
+- 😄 **Pronouns:** He/Him
+- ⚡ **Outside tech:** Ex-barista ☕, former swim coach 🏊, 5 km Half Oceanman Bali finisher, and training for a 21.1 km half marathon
 
-###
+### Featured Builds
+
+- **[Brain2 — Cross-AI Remote MCP Server](https://github.com/colin-woon/brain2)** (`TypeScript, Cloudflare Workers, Cloudflare D1 (SQLite FTS5), OAuth 2.0`) — Live personal remote MCP memory server deployed on Cloudflare Workers with D1 (SQLite), used daily across Claude, ChatGPT, and Gemini.
+- **[ft_transcendence — 42 Overflow](https://github.com/colin-woon/7.0_ft_transcendence)** (`Go, Next.js, React, TypeScript`) — 42 Core Program capstone (125/100): a secure social and Q&A platform for the 42 Network.
+- **[AmDash — Data Quality Stewardship Platform](https://github.com/colin-woon)** (`Next.js, FastAPI, Firebase, Vector Search`) — Data quality issue tracking platform built for data stewardship teams, featuring an analytics dashboard, root cause analysis workflows, and vector-based duplicate detection to surface recurring data defects.
+- **[QuantumBaes — Quantum-Hybrid Deepfake Audio Detector](https://github.com/colin-woon)** (`PyTorch, PennyLane, Flask, React`) — Quantum-hybrid AI model for deepfake audio detection built in 24 hours; won Regional Champion at UST Malaysia D3CODE and advanced to the Global Finals.
+
+<h2 align="center">Techs I Use ⚒️</h2>
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" height="40" alt="go logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo" />
 </div>
 
-###
+---
+
 <img src="https://raw.githubusercontent.com/colin-woon/colin-woon/output/snake.svg" alt="Snake animation" />
