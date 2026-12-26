@@ -1,0 +1,666 @@
+# ==============================================================================
+# Colin Woon — Career Profile Single Source of Truth (SSOT)
+# ==============================================================================
+# Public raw URL: https://raw.githubusercontent.com/colin-woon/colin-woon/main/profile.yaml
+#
+# Consumers:
+#   1. profile.md (auto-generated human-readable Markdown mirror of this file)
+#   2. GitHub Profile README.md (auto-generated via GitHub Actions)
+#   3. Portfolio Website (fetched at build time -> GitHub Pages)
+#   4. LinkedIn (manual 1-to-1 sync from profile.md / git diff)
+#   5. Local private tools (career-ops, brain2)
+#
+# Privacy Rules (enforced by scripts/validate_profile.py):
+#   - Brewing client is ALWAYS anonymized as "multinational brewing group".
+#   - No private phone numbers, salary expectations, or internal career notes.
+# ==============================================================================
+
+schema_version: 1
+last_updated: "2026-12-25"
+
+profile:
+  first_name: "Colin"
+  last_name: "Woon"
+  legal_name: "Woon Yong Jiang (Colin)"
+  pronouns: "He/Him"
+  headline: "IT × Business | Data & Solutions Engineer (D365 ERP Migration & Analytics) | 42KL Graduate | 5× Hackathon Podium | Ex-F&B Ops"
+  hero_subtitle: "IT × Business — Engineer's Depth, Operator's Instincts"
+  tagline: "Engineer's depth, business operator's instincts."
+  location:
+    city: "Kuala Lumpur"
+    state: "Federal Territory of Kuala Lumpur"
+    country: "Malaysia"
+    display: "Kuala Lumpur, Malaysia"
+  availability:
+    status: "Open to opportunities"
+    target_roles:
+      - "Data Analyst / BI Analyst"
+      - "Solutions Engineer / Pre-Sales"
+      - "Technical / IT / Implementation Consultant (ERP & Data)"
+      - "Junior Product Manager"
+      - "Junior Data Engineer"
+  contact:
+    email: "colin.wyj@gmail.com"
+    linkedin: "https://www.linkedin.com/in/colin-woon"
+    github: "https://github.com/colin-woon"
+    portfolio: "https://colin-woon.github.io/portfolio-website"
+
+  # LinkedIn "About" section (max 2,600 chars)
+  about: |
+    I work where IT meets the business — bringing an engineer's depth with a business operator's instincts.
+
+    Most technical projects don't fail because of code; they fail when data models, tooling, and real-world operations drift apart. Before entering tech, I ran purchasing, outlet cost analysis, and operations for a multi-outlet F&B group. That background trained me to ask the right questions early, talk comfortably with non-technical stakeholders, and know what not to build.
+
+    What I've delivered recently:
+    • Enterprise ERP & Data Migration (ALPHV Technologies): Owned data transformation, validation, and migration readiness for 36 of 96 Dynamics 365 F&O entity types (~108 workloads) across 3 legal entities (MY & SG) for a multinational brewing group. Walked the physical warehouse to reconcile stock outliers, bridged Microsoft/partner engineers across India, China, and HK with MY/SG business users, and built a modular Power Query (.m) framework adopted across 90+ workbooks — cutting refresh times from 40 minutes to 10 minutes (and minutes to seconds) so a 3-person team could hit a strict blackout deadline.
+    • Technical Education & Leadership (42 Kuala Lumpur): Graduated from the 42KL Core Program (serving as Tech Lead on our 125/100 full-stack capstone), then returned as a Curriculum Developer & Facilitator for the K-Youth Data & AI program — designing an end-to-end Medallion Architecture ETL module (Python, Pydantic, SQLite) and running Git workshops across two cohorts.
+    • Rapid Prototyping & Pragmatic AI: 5 hackathon podium finishes (including 1 Regional Champion & Global Finalist) across 11 hackathons, plus live personal tooling like Brain2 (a serverless cross-AI MCP memory server on Cloudflare Workers + D1).
+
+    How I work:
+    • First-principles clarity: Strip away jargon, understand the business constraint first, and document the trade-offs behind every technical decision.
+    • Build for constraints, not resumes: The best solution is the one the team can actually run and maintain under real IT, timeline, and budget limits.
+    • Streamline and automate: Turn repetitive manual work into repeatable pipelines, clean SOPs, and testable workflows.
+
+    Currently pursuing a part-time BIT (Hons) in Business Analytics at Open University Malaysia (starting Jan 2027) and open to roles in Data/BI Analytics, Solutions Engineering, Technical/ERP Consulting, and Product.
+
+# LinkedIn "Featured" section
+featured:
+  - title: "Portfolio Website"
+    type: "link"
+    url: "https://colin-woon.github.io/portfolio-website"
+    description: "Interactive portfolio showcasing enterprise data work, engineering projects, hackathons, and technical writing."
+    show_on_linkedin: true
+  - title: "Brain2 — Cross-AI Remote MCP Server"
+    type: "link"
+    url: "https://github.com/colin-woon/brain2"
+    description: "Live serverless MCP memory server on Cloudflare Workers + D1 (SQLite FTS5) used daily across Claude, ChatGPT, and Gemini."
+    show_on_linkedin: true
+  - title: "2025 Unwrapped: $4k Win to a C-suite Reality Check"
+    type: "post"
+    url: "https://www.linkedin.com/in/colin-woon/recent-activity/all/"
+    description: "Reflections on 2025 hackathons (IOTIX, AmDash, QuantumBaes, UST Global Finals) and building a C++ HTTP/1.1 web server."
+    show_on_linkedin: true
+
+# LinkedIn "Experience" section (each description max 2,000 chars)
+experience:
+  - company: "ALPHV Technologies Sdn Bhd"
+    asset_key: "alphv"
+    title: "Forward Deployed Engineer (Data)"
+    employment_type: "Contract"
+    location: "Shah Alam, Selangor, Malaysia"
+    start_date: "2026-05"
+    end_date: "2026-10"
+    current: false
+    show_on_linkedin: true
+    show_on_portfolio: true
+    portfolio_summary: "Owned 36/96 Dynamics 365 F&O migration entity types (~108 workloads) across 3 MY/SG legal entities for a multinational brewing group; built a modular Power Query (.m) framework adopted across 90+ workbooks."
+    skills:
+      - "Microsoft Dynamics 365 F&O"
+      - "Power Query (M)"
+      - "Data Migration"
+      - "Data Transformation"
+      - "Root Cause Analysis"
+      - "Stakeholder Management"
+      - "Azure DevOps"
+    description: |
+      Deployed on a fixed-term contract to a multinational brewing group's SAP to Microsoft Dynamics 365 Finance and Operations (F&O) ERP data migration across 3 legal entities (Malaysia production, Malaysia & Singapore distribution), covering milestones DM4 through DM7.
+
+      • Owned data transformation, validation, and migration readiness for 36 of 96 D365 entity types (~108 entity-level workloads) spanning finance (AR, AP, bank, open balances, local open balances), warehouse/inventory, customer, fixed assets, projects, pricing, and budgeting.
+      • Facilitated cross-border alignment between Microsoft and implementation partner consultants/developers (India, China, Hong Kong) and MY/SG business end users, translating functional and business requirements into D365-ready logic and load sequencing.
+      • Visited the client's physical warehouse to align inventory data models with actual storage operations, surfacing data outliers ahead of migration.
+      • Architected and documented a reusable Power Query framework centralizing shared logic into external ".m" modules, adopted team-wide across 90+ entity workbooks (30+ owned directly).
+      • Cut workbook refresh times from up to 40 minutes to 10 minutes (complex workloads) and minutes to seconds (standard workflows) by redesigning SharePoint API access via synchronized OneDrive and parameterized paths — deliberately built on the client's approved stack to fit IT-restricted laptops. Delivered by end of month 2, enabling a 3-person team (down from 7) to hit the client's planned blackout deadline.
+      • Led Global Address master data standardization across all 3 companies and traced defect root causes across source systems, transformation pipelines, dependencies, and D365 configuration using Azure DevOps.
+
+  - company: "42 Kuala Lumpur"
+    asset_key: "42kl"
+    title: "Curriculum Developer & Facilitator (K-Youth Data & AI)"
+    employment_type: "Contract"
+    location: "Kuala Lumpur, Malaysia"
+    start_date: "2026-04"
+    end_date: "2026-07"
+    current: false
+    show_on_linkedin: true
+    show_on_portfolio: true
+    portfolio_summary: "Co-created 42KL's 4-week K-Youth Data & AI program (Medallion Architecture ETL in Python, Pydantic & SQLite) and facilitated Git workshops across two cohorts."
+    skills:
+      - "Python"
+      - "ETL Pipelines"
+      - "Medallion Architecture"
+      - "Pydantic"
+      - "SQLite"
+      - "Curriculum Design"
+      - "Technical Facilitation"
+      - "Git"
+    description: |
+      Co-created and facilitated the 4-week 42 Kuala Lumpur K-Youth Development Program, "Build & Lead: Data, AI & Automation with Python".
+
+      • Designed the Week 1 end-to-end Data Engineering ETL module using Python, Pydantic, and SQLite, enforcing Medallion Architecture across raw ingestion (Bronze), schema-validated transformation (Silver), SQLite warehouse loading (Gold), and post-load data quality auditing.
+      • Authored the Week 4 Independent Project capstone specification requiring paired full-stack delivery combining data ingestion, intentional AI integration, engineering standards (Conventional Commits, linting, pinned dependencies), and live demo defense.
+      • Restructured team curriculum workflow from monolithic editing to parallel ownership, compressing the design cycle to meet a strict 20-day deadline.
+      • Facilitated a hands-on Git workshop twice across two cohorts alongside 42 Kuala Lumpur BOCALs.
+
+  - company: "Big Ocean Dive"
+    asset_key: "bigocean"
+    title: "Contract Trip Leader & Facilitator"
+    employment_type: "Contract"
+    location: "Malaysia & Thailand"
+    start_date: "2025-06"
+    end_date: "2026-01"
+    current: false
+    show_on_linkedin: true
+    show_on_portfolio: false
+    portfolio_summary: "Led international school students on IB experiential learning and outdoor fieldwork trips across Malaysia and Thailand."
+    skills:
+      - "Facilitation"
+      - "Group Leadership"
+      - "Risk Management"
+      - "Fieldwork Coordination"
+    description: |
+      Led international school students on International Baccalaureate (IB) experiential learning and outdoor fieldwork trips, balancing student safety, group dynamics, and structured learning outcomes.
+
+      • Facilitated a 5D4N Redang Island experiential learning program (Jun–Jul 2025) and a 3D2N limestone/cave geology fieldwork excursion in Phang Nga & Namtok forest, Thailand for Year 8 international school students (Jan 2026).
+      • Completed outdoor facilitator training in Kuching, Sarawak (Oct 2025).
+
+  - company: "Swim Life Academy"
+    asset_key: "swimlife"
+    title: "Swimming Instructor"
+    employment_type: "Part-time"
+    location: "Subang Jaya, Selangor, Malaysia"
+    start_date: "2023-04"
+    end_date: "2026-02"
+    current: false
+    show_on_linkedin: true
+    show_on_portfolio: false
+    portfolio_summary: "Coached leisure and pre-competition swimming classes and coordinated 3 consecutive annual swimming galas."
+    skills:
+      - "Coaching"
+      - "Event Coordination"
+      - "Communication"
+    description: |
+      • Coached leisure and pre-competition swimming classes, adapting instruction across age groups and skill levels.
+      • Served as main program coordinator for 3 consecutive annual swimming galas, setting event agendas, heat order, and on-deck execution.
+      • Earned the International Life Saving (ILS) Certificate (2024).
+
+  - company: "Newswav Sdn Bhd"
+    asset_key: "newswav"
+    title: "Tech Intern"
+    employment_type: "Internship"
+    location: "Petaling Jaya, Selangor, Malaysia"
+    start_date: "2023-11"
+    end_date: "2024-03"
+    current: false
+    show_on_linkedin: true
+    show_on_portfolio: true
+    portfolio_summary: "Shipped production features in Laravel, Vue.js, and MySQL following MVC principles in an agile sprint workflow."
+    skills:
+      - "Laravel"
+      - "Vue.js"
+      - "MySQL"
+      - "CSS Flexbox"
+      - "Jira"
+      - "Git"
+    description: |
+      • Shipped production features in an agile Laravel/Vue.js MVC codebase with Jira ticket management.
+      • Integrated a MySQL database with the Laravel backend and Vue.js frontend to build a pin highlight feature.
+      • Improved mobile web experiences through responsive UI layouts in Vue.js using CSS Flexbox.
+      • Configured local firewall rules and TCP ports to enable live mobile device testing during development.
+      • Managed feature branches, pull requests, and code merges across agile sprint cycles.
+
+  - company: "Memorie Cafe"
+    asset_key: "memorie"
+    title: "Operation Executive cum Purchaser"
+    employment_type: "Full-time"
+    location: "Kuala Lumpur, Malaysia"
+    start_date: "2022-08"
+    end_date: "2023-03"
+    current: false
+    show_on_linkedin: true
+    show_on_portfolio: true
+    portfolio_summary: "Ran daily outlet cost & profit analysis (SQL Accounting, Dinlr POS, Google Sheets) and purchasing across a 5-outlet F&B group."
+    skills:
+      - "Business Analysis"
+      - "Google Sheets"
+      - "SQL Accounting"
+      - "Procurement"
+      - "Operations Management"
+      - "Inventory Control"
+    description: |
+      Managed purchasing, cost analysis, and multi-outlet operations across a 5-outlet F&B group and its central kitchen.
+
+      • Built daily outlet purchase cost and departmental profit analyses in Google Sheets using data exported from SQL Accounting and the Dinlr POS system.
+      • Executed stock purchasing decisions across all outlets and the central kitchen, and planned equipment procurement for new outlet launches.
+      • Administered SQL Accounting workflows including invoice processing, data entry, stock group setup, and maintenance of 90+ stock items.
+      • Managed 130+ operational, management, and supplier WhatsApp groups, coordinated central-kitchen-to-outlet logistics, and maintained vendor relationships.
+      • Participated in upper management meetings to propose operational improvements and trained new hires on bar SOPs and beverage quality control.
+
+  - company: "Memorie Cafe"
+    asset_key: "memorie"
+    title: "Senior Barista & Service Crew"
+    employment_type: "Full-time"
+    location: "Kuala Lumpur, Malaysia"
+    start_date: "2020-09"
+    end_date: "2022-07"
+    current: false
+    show_on_linkedin: true
+    show_on_portfolio: false
+    portfolio_summary: "Coordinated front-of-house and culinary operations, trained line staff, and earned the Most Improvement Award (2022)."
+    skills:
+      - "Operations Coordination"
+      - "Staff Training"
+      - "Customer Service"
+      - "Quality Control"
+    description: |
+      • Coordinated front-of-house staff with the culinary team and trained line staff on grooming, food, and beverage preparation standards.
+      • Orchestrated dine-in, takeaway, and delivery service flow alongside real-time stock availability and beverage SOP improvements.
+      • Gathered feedback from regular customers and tailored beverage preparation to individual preferences.
+      • Awarded Most Improvement Award at Memorie Cafe's 7th Anniversary Annual Dinner (Mar 2022).
+
+  - company: "Kewdoo"
+    asset_key: "kewdoo"
+    title: "IT Development & Support"
+    employment_type: "Internship"
+    location: "Kuala Lumpur, Malaysia"
+    start_date: "2022-05"
+    end_date: "2022-07"
+    current: false
+    show_on_linkedin: true
+    show_on_portfolio: true
+    portfolio_summary: "Refactored client Flutter/Dart code toward clean architecture, assisted Dinlr POS printer networking, and tested REST APIs with Postman."
+    skills:
+      - "Flutter"
+      - "Dart"
+      - "REST APIs"
+      - "Postman"
+      - "Jira"
+      - "Git"
+    description: |
+      Gained dual exposure to business development and software engineering at an F&B IT solutions provider (Dinlr POS, queue management, custom enterprise mobile apps).
+
+      • Refactored an existing client codebase toward clean architecture using Dart and built frontend interactions and UI in Flutter.
+      • Assisted with network routing for EPSON receipt printers during on-site Dinlr POS deployments.
+      • Tested REST APIs with Postman and managed tasks using Git, Jira, and Bitbucket.
+
+# LinkedIn "Education" section
+education:
+  - school: "Open University Malaysia"
+    asset_key: "oum"
+    degree: "Bachelor of Information Technology (Hons)"
+    field_of_study: "Business Analytics"
+    start_date: "2027-01"
+    end_date: "2030-01"
+    current: true
+    grade: "In progress (Part-time; shortened via credit transfers)"
+    description: "Part-time honours degree specializing in Business Analytics (January 2027 intake, Petaling Jaya Learning Centre)."
+    show_on_linkedin: true
+    show_on_portfolio: true
+
+  - school: "42 Kuala Lumpur"
+    asset_key: "42kl"
+    degree: "Competency in Computer Science (42 Core Program)"
+    field_of_study: "Computer Science"
+    start_date: "2024-06"
+    end_date: "2026-05"
+    current: false
+    grade: "Graduate"
+    description: "Peer-reviewed, self-directed software and systems engineering curriculum covering C, C++, Docker infrastructure, networking, and full-stack architecture. (Completed 42KL Piscine Bootcamp in Jul–Aug 2023.)"
+    show_on_linkedin: true
+    show_on_portfolio: true
+
+  - school: "Asia Pacific University of Technology & Innovation (APU / APIIT)"
+    asset_key: "apu"
+    degree: "Diploma in Information and Communications Technology"
+    field_of_study: "Data Informatics"
+    start_date: "2020-05"
+    end_date: "2022-09"
+    current: false
+    grade: "CGPA 3.84 / 4.00"
+    description: "Specialism in Data Informatics."
+    show_on_linkedin: true
+    show_on_portfolio: true
+
+  - school: "SMK Seri Sentosa"
+    asset_key: "smkss"
+    degree: "Sijil Pelajaran Malaysia (SPM)"
+    field_of_study: "Pure Science"
+    start_date: "2014-01"
+    end_date: "2018-12"
+    current: false
+    grade: "Straight As (4 A+, 4 A, 1 A-)"
+    description: "Pure Science stream (9 subjects: A+ in Mathematics, Chemistry, Physics, Biology). Awarded Best Physics SPM Score and Best Biology SPM Score."
+    show_on_linkedin: true
+    show_on_portfolio: false
+
+# LinkedIn "Licenses & Certifications" section
+certifications:
+  - name: "Introduction to Model Context Protocol"
+    issuer: "Anthropic (Claude Academy)"
+    issue_date: "2026"
+    show_on_linkedin: true
+  - name: "Postman API Fundamentals Student Expert"
+    issuer: "Postman"
+    issue_date: "2025"
+    show_on_linkedin: true
+  - name: "HCCDA - Tech Essentials"
+    issuer: "Huawei Cloud"
+    issue_date: "2025"
+    show_on_linkedin: true
+
+# Projects (full catalog for Portfolio & CV; toggle show_on_portfolio / show_on_linkedin independently)
+projects:
+  - name: "Brain2 — Cross-AI Remote MCP Server"
+    start_date: "2026-12"
+    end_date: "2026-12"
+    category: "AI & Serverless Infrastructure"
+    repo_url: "https://github.com/colin-woon/brain2"
+    blog_url: "" # Add portfolio blog URL once published
+    show_on_linkedin: true
+    show_on_portfolio: true
+    featured_on_github: true
+    stack:
+      - "TypeScript"
+      - "Cloudflare Workers"
+      - "Cloudflare D1 (SQLite FTS5)"
+      - "OAuth 2.0"
+      - "MCP"
+      - "GitHub Actions"
+    description: |
+      Live personal remote MCP memory server deployed on Cloudflare Workers with D1 (SQLite), used daily across Claude, ChatGPT, and Gemini. Shipped across 4 phased PRs with CI tests and auto-deploy on merge: GitHub OAuth allowlist, FTS5 full-text search, optimistic concurrency via if_version, and async one-way GitHub backup (15-minute cron retries, per-path sync locks, Conventional Commit logs). Deliberately kept storage as plain Markdown + FTS5 instead of over-engineering with embeddings or LLM extraction.
+
+  - name: "ft_transcendence — 42 Overflow"
+    start_date: "2026-02"
+    end_date: "2026-05"
+    category: "Full-Stack Capstone"
+    role: "Tech Lead (Team of 5)"
+    score: "125/100"
+    repo_url: "https://github.com/colin-woon/7.0_ft_transcendence"
+    show_on_linkedin: true
+    show_on_portfolio: true
+    featured_on_github: true
+    stack:
+      - "Go"
+      - "Next.js"
+      - "React"
+      - "TypeScript"
+      - "PostgreSQL"
+      - "sqlc"
+      - "OpenAPI"
+      - "SSE"
+      - "Docker Compose"
+    description: |
+      42 Core Program capstone (125/100): a secure social and Q&A platform for the 42 Network. As Tech Lead, designed repository structure, multi-service boundaries (Next.js, Go, Quarkus, FastAPI), and standardized 4 dev environments with Docker Compose. Built and owned the real-time SSE chat backend in Go (SSE + HTTP POST over WebSockets, contract-first OpenAPI with oapi-codegen, sqlc typed SQL over PostgreSQL, transactional friendship state machine) and the Next.js/Zustand chat & friends UI (~2.6k lines). Authored 52/61 commits to services/chat and was top contributor overall (~198/554 commits).
+
+  - name: "AmDash — Data Quality Stewardship Platform"
+    start_date: "2025"
+    end_date: "2025"
+    category: "Data Governance & Analytics"
+    award: "42 × AmBank HackLab — Top 5 Finalist"
+    repo_url: "https://github.com/colin-woon/ambank_hackathon_2025"
+    show_on_linkedin: true
+    show_on_portfolio: true
+    featured_on_github: true
+    stack:
+      - "Next.js"
+      - "FastAPI"
+      - "Firebase"
+      - "Vector Search"
+    description: |
+      Data quality issue tracking platform built for data stewardship teams, featuring an analytics dashboard, root cause analysis workflows, and vector-based duplicate detection to surface recurring data defects.
+
+  - name: "Inception — Multi-Container Docker Infrastructure"
+    start_date: "2026-02"
+    end_date: "2026-02"
+    category: "Infrastructure & DevOps"
+    score: "125/100"
+    repo_url: "https://github.com/colin-woon/6.1_inception"
+    show_on_linkedin: true
+    show_on_portfolio: true
+    featured_on_github: false
+    stack:
+      - "Docker"
+      - "Docker Compose"
+      - "Nginx"
+      - "MariaDB"
+      - "Redis"
+      - "TLS 1.2/1.3"
+    description: |
+      Solo 42KL infrastructure project (125/100): built 8 custom Debian/Alpine Dockerfiles orchestrated with Docker Compose on an isolated bridge network — NGINX HTTPS reverse proxy with subdomain routing, WordPress + php-fpm, MariaDB, Redis object cache, Adminer, cAdvisor, and Uptime Kuma, with idempotent PID 1 lifecycles, non-root services, and file-based Docker secrets.
+
+  - name: "QuantumBaes — Quantum-Hybrid Deepfake Audio Detector"
+    start_date: "2025-09"
+    end_date: "2025-09"
+    category: "AI & Hackathon"
+    award: "UST Malaysia D3CODE 24-Hr Regional Hackathon — Champion & Global Finalist"
+    repo_url: "https://github.com/colin-woon"
+    show_on_linkedin: false
+    show_on_portfolio: false
+    featured_on_github: true
+    stack:
+      - "PyTorch"
+      - "PennyLane"
+      - "Flask"
+      - "React"
+    description: |
+      Quantum-hybrid AI model for deepfake audio detection built in 24 hours; won Regional Champion at UST Malaysia D3CODE and advanced to the Global Finals.
+
+  - name: "IOTIX — Anti-Scalping Verified Ticketing"
+    start_date: "2025-07"
+    end_date: "2025-07"
+    category: "Web3 & Identity"
+    award: "IOTA Hackathon Malaysia — 2nd Place"
+    repo_url: "https://github.com/colin-woon"
+    show_on_linkedin: false
+    show_on_portfolio: false
+    featured_on_github: false
+    stack:
+      - "IOTA"
+      - "Move"
+      - "AWS Rekognition"
+      - "Supabase"
+    description: |
+      Anti-scalping ticketing prototype binding event tickets to verified identities using facial recognition and IOTA Move smart contracts.
+
+  - name: "LibQT — HMM Quantitative Trading Backtester"
+    start_date: "2025-04"
+    end_date: "2025-04"
+    category: "Quantitative Analytics"
+    award: "University Malaya Hackathon — 2nd Place"
+    repo_url: "https://github.com/colin-woon/umhackathon_2025"
+    show_on_linkedin: false
+    show_on_portfolio: false
+    featured_on_github: false
+    stack:
+      - "Python"
+      - "Pandas"
+      - "Hidden Markov Models"
+    description: |
+      Beginner-friendly quantitative trading backtesting framework using Hidden Markov Models on on-chain market data.
+
+  - name: "Databaes — Private Blockchain Document Sharing"
+    start_date: "2025-01"
+    end_date: "2025-01"
+    category: "Web3 & Security"
+    award: "GodamLah! Hackathon (Datasonic) — 2nd Place"
+    repo_url: "https://github.com/colin-woon"
+    show_on_linkedin: false
+    show_on_portfolio: false
+    featured_on_github: false
+    stack:
+      - "Hyperledger Fabric"
+      - "IPFS"
+      - "Next.js"
+      - "MongoDB"
+    description: |
+      Private blockchain secure document sharing prototype built in 48 hours using Hyperledger Fabric and IPFS.
+
+  - name: "DermaDAO — Quadratic Funding Charity Platform"
+    start_date: "2025-04"
+    end_date: "2025-04"
+    category: "Web3 & Fintech"
+    award: "USM Varsity Hackathon — 5th Place"
+    repo_url: "https://github.com/colin-woon"
+    show_on_linkedin: false
+    show_on_portfolio: false
+    featured_on_github: false
+    stack:
+      - "Blockchain"
+      - "Quadratic Funding"
+    description: |
+      Transparent charity funding platform leveraging quadratic funding; finished 5th out of ~300 teams and was the only Blockchain & Fintech project in the Top 10.
+
+  - name: "HTTP/1.1 Web Server in C++98"
+    start_date: "2025-11"
+    end_date: "2025-11"
+    category: "Systems Programming"
+    repo_url: "https://github.com/colin-woon"
+    show_on_linkedin: false
+    show_on_portfolio: false
+    featured_on_github: false
+    stack:
+      - "C++98"
+      - "HTTP/1.1"
+      - "CGI"
+      - "Non-blocking poll()"
+    description: |
+      Custom HTTP/1.1 web server built from scratch in C++98 supporting GET/POST/DELETE, CGI execution, and >99.5% availability under siege stress tests, with automated request-parsing and CGI test suites.
+
+  - name: "APEL Evidence PDF Builder"
+    start_date: "2026-12"
+    end_date: "2026-12"
+    category: "Developer Tooling"
+    repo_url: "https://github.com/colin-woon"
+    show_on_linkedin: false
+    show_on_portfolio: false
+    featured_on_github: false
+    stack:
+      - "Python"
+      - "ReportLab"
+      - "argparse"
+    description: |
+      Python CLI tool that compiles a structured project knowledge base into an evidence PDF with GitHub links automatically pinned to specific commits.
+
+  - name: "Portfolio Website"
+    start_date: "2025"
+    end_date: "2026"
+    category: "Web & CI/CD"
+    url: "https://colin-woon.github.io/portfolio-website"
+    repo_url: "https://github.com/colin-woon/portfolio-website"
+    show_on_linkedin: false
+    show_on_portfolio: false
+    featured_on_github: false
+    stack:
+      - "GitHub Actions"
+      - "GitHub Pages"
+    description: |
+      Personal portfolio and technical blog deployed via GitHub Actions CI/CD to GitHub Pages, consuming profile.yaml as its Single Source of Truth.
+
+# LinkedIn "Honors & Awards" + Portfolio Hackathons section
+honors_and_awards:
+  - title: "UST Regional Hackathon Malaysia 2025"
+    asset_key: "ust_2025"
+    placement: "QuantumBaes - Champion"
+    issuer: "UST"
+    date: "2025-09"
+    project: "QuantumBaes"
+    show_on_linkedin: true
+    show_on_portfolio: true
+  - title: "IOTA Malaysia Hackathon 2025"
+    asset_key: "iota_2025"
+    placement: "IOTIX - 2nd Place"
+    issuer: "IOTA"
+    date: "2025-07"
+    project: "IOTIX"
+    show_on_linkedin: false
+    show_on_portfolio: true
+  - title: "UM Hackathon 2025"
+    asset_key: "umhack_2025"
+    placement: "LibQT - 1st Runner-Up"
+    issuer: "University Malaya / Balaena Quant"
+    date: "2025-04"
+    project: "LibQT"
+    show_on_linkedin: false
+    show_on_portfolio: true
+  - title: "Varsity Hackathon USM 2025"
+    asset_key: "vhack_2025"
+    placement: "DermaDAO - 5th Place"
+    issuer: "Universiti Sains Malaysia"
+    date: "2025-04"
+    project: "DermaDAO"
+    show_on_linkedin: false
+    show_on_portfolio: true
+  - title: "GodamLah! by Datasonic 2025"
+    asset_key: "godamlah_2025"
+    placement: "Databaes - 1st Runner-Up"
+    issuer: "Datasonic"
+    date: "2025-01"
+    project: "Databaes"
+    show_on_linkedin: false
+    show_on_portfolio: true
+  - title: "HackLab 2025 by AmBank × 42KL"
+    asset_key: "hacklab_2025"
+    placement: "AmDash - Top 5 Finalist"
+    issuer: "42 Kuala Lumpur & AmBank"
+    date: "2025"
+    project: "AmDash"
+    show_on_linkedin: false
+    show_on_portfolio: true
+  - title: "Most Improvement Award"
+    asset_key: "memorie_award"
+    placement: "Most Improvement Award"
+    issuer: "Memorie Cafe (7th Anniversary Annual Dinner)"
+    date: "2022-03"
+    show_on_linkedin: false
+    show_on_portfolio: false
+
+# LinkedIn "Skills" section + categorized stack for GitHub README / Portfolio
+skills:
+  top:
+    - "Data Transformation"
+    - "Dynamics 365 Finance & Operations"
+    - "Root Cause Analysis"
+    - "Power Query (M)"
+    - "SQL & Python"
+  data:
+    - "Microsoft Excel (Power Query, Pivot Tables, Lookups)"
+    - "Power Query (M)"
+    - "SQL"
+    - "Python (Pandas, Pydantic)"
+    - "ETL / Medallion Architecture"
+    - "Dynamics 365 F&O Data Migration & Validation"
+    - "Root Cause Analysis"
+    - "Google Sheets"
+    - "SQL Accounting"
+  engineering:
+    - "Python"
+    - "TypeScript / JavaScript"
+    - "Go"
+    - "C / C++"
+    - "React / Next.js"
+    - "FastAPI / Flask"
+    - "PostgreSQL / MySQL / SQLite (D1, FTS5)"
+    - "REST APIs / OpenAPI / SSE"
+    - "Cloudflare Workers"
+    - "Docker / Docker Compose / Nginx"
+    - "GitHub Actions"
+  tools:
+    - "Linux (Ubuntu)"
+    - "Azure DevOps"
+    - "Jira"
+    - "Git"
+    - "SharePoint / OneDrive"
+    - "Postman"
+
+# LinkedIn "Languages" section
+languages:
+  - language: "English"
+    proficiency: "Native or bilingual proficiency"
+  - language: "Mandarin"
+    proficiency: "Full professional proficiency"
+  - language: "Malay"
+    proficiency: "Full professional proficiency"
+
+# Personal / Endurance highlights (for Portfolio Website & GitHub README)
+interests:
+  - "Open-water swimming (completed 5 km Half Oceanman Bali, Jun 2026; 16 km Perhentian Island mixed relay, Sep 2024)"
+  - "Running (training for a 21.1 km half marathon)"
+  - "Table tennis, padel, and basketball"
