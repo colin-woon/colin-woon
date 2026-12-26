@@ -50,3 +50,18 @@ jobs:
           git add README.md profile.md
           git commit -m "docs: sync README.md and profile.md from profile.yaml"
           git push
+
+      - name: Trigger portfolio-website rebuild
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        env:
+          DISPATCH_TOKEN: ${{ secrets.PORTFOLIO_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "${DISPATCH_TOKEN}" ]; then
+            echo "PORTFOLIO_DISPATCH_TOKEN secret not set; skipping portfolio-website dispatch."
+            exit 0
+          fi
+          curl -fsSL -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${DISPATCH_TOKEN}" \
+            https://api.github.com/repos/colin-woon/portfolio-website/actions/workflows/deploy.yml/dispatches \
+            -d '{"ref":"main"}'
