@@ -13,19 +13,14 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 PROFILE_PATH = REPO_ROOT / "profile.yaml"
 
 DEVICON_BASE = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons"
-GITHUB_TECH_ICONS = [
-    ("python", "python/python-original.svg"),
-    ("go", "go/go-original-wordmark.svg"),
-    ("typescript", "typescript/typescript-original.svg"),
-    ("c", "c/c-original.svg"),
-    ("cplusplus", "cplusplus/cplusplus-original.svg"),
-    ("postgresql", "postgresql/postgresql-original.svg"),
-    ("sqlite", "sqlite/sqlite-original.svg"),
-    ("docker", "docker/docker-original.svg"),
-    ("linux", "linux/linux-original.svg"),
-    ("nextjs", "nextjs/nextjs-original.svg"),
-    ("react", "react/react-original.svg"),
-]
+
+
+def resolve_skill_icon_url(item: dict) -> str | None:
+    if item.get("icon_url"):
+        return str(item["icon_url"])
+    if item.get("devicon"):
+        return f"{DEVICON_BASE}/{item['devicon']}"
+    return None
 
 
 def fmt_date(value: str | None) -> str:
@@ -153,8 +148,12 @@ def render_readme_md(data: dict) -> str:
     featured_projects = [proj for proj in data.get("projects", []) if proj.get("featured_on_github")]
 
     icon_tags = []
-    for alt, rel_path in GITHUB_TECH_ICONS:
-        icon_tags.append(f'  <img src="{DEVICON_BASE}/{rel_path}" height="40" alt="{alt} logo" />')
+    for item in data.get("skills", {}).get("icons", []):
+        url = resolve_skill_icon_url(item)
+        if not url:
+            continue
+        alt = item.get("name", "skill")
+        icon_tags.append(f'  <img src="{url}" height="40" alt="{alt} logo" />')
         icon_tags.append('  <img width="12" />')
     if icon_tags:
         icon_tags.pop()  # remove trailing spacer
