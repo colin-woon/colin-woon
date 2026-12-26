@@ -15,23 +15,13 @@ IT × Business | Data & Solutions Engineer (D365 ERP Migration & Analytics) | 42
 - **GitHub:** https://github.com/colin-woon
 - **LinkedIn:** https://www.linkedin.com/in/colin-woon
 
-## About (2381 / 2,600 chars)
+## About (695 / 2,600 chars)
 
 I work where IT meets the business — bringing an engineer's depth with a business operator's instincts.
 
-Most technical projects don't fail because of code; they fail when data models, tooling, and real-world operations drift apart. Before entering tech, I ran purchasing, outlet cost analysis, and operations for a multi-outlet F&B group. That background trained me to ask the right questions early, talk comfortably with non-technical stakeholders, and know what not to build.
+Before tech, I ran purchasing, outlet cost analysis, and operations for a multi-outlet F&B group. Since then, I've graduated from 42 Kuala Lumpur, co-created 42KL's K-Youth Data & AI curriculum, won 5 hackathon podiums, and owned 36/96 Dynamics 365 F&O migration entities (~108 workloads) across 3 MY/SG legal entities for a multinational brewing group — building a modular Power Query framework adopted across 90+ workbooks.
 
-What I've delivered recently:
-• Enterprise ERP & Data Migration (ALPHV Technologies): Owned data transformation, validation, and migration readiness for 36 of 96 Dynamics 365 F&O entity types (~108 workloads) across 3 legal entities (MY & SG) for a multinational brewing group. Walked the physical warehouse to reconcile stock outliers, bridged Microsoft/partner engineers across India, China, and HK with MY/SG business users, and built a modular Power Query (.m) framework adopted across 90+ workbooks — cutting refresh times from 40 minutes to 10 minutes (and minutes to seconds) so a 3-person team could hit a strict blackout deadline.
-• Technical Education & Leadership (42 Kuala Lumpur): Graduated from the 42KL Core Program (serving as Tech Lead on our 125/100 full-stack capstone), then returned as a Curriculum Developer & Facilitator for the K-Youth Data & AI program — designing an end-to-end Medallion Architecture ETL module (Python, Pydantic, SQLite) and running Git workshops across two cohorts.
-• Rapid Prototyping & Pragmatic AI: 5 hackathon podium finishes (including 1 Regional Champion & Global Finalist) across 11 hackathons, plus live personal tooling like Brain2 (a serverless cross-AI MCP memory server on Cloudflare Workers + D1).
-
-How I work:
-• First-principles clarity: Strip away jargon, understand the business constraint first, and document the trade-offs behind every technical decision.
-• Build for constraints, not resumes: The best solution is the one the team can actually run and maintain under real IT, timeline, and budget limits.
-• Streamline and automate: Turn repetitive manual work into repeatable pipelines, clean SOPs, and testable workflows.
-
-Currently pursuing a part-time BIT (Hons) in Business Analytics at Open University Malaysia (starting Jan 2027) and open to roles in Data/BI Analytics, Solutions Engineering, Technical/ERP Consulting, and Product.
+Starting a part-time BIT (Hons) in Business Analytics at OUM (Jan 2027) and open to Data/BI Analytics, Solutions Engineering, ERP/IT Consulting, and Product roles.
 
 ---
 
