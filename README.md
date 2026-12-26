@@ -42,9 +42,9 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" height="40" alt="Cloudflare logo" />
   <img width="12" />
-  <img src="https://cdn.simpleicons.org/claude/D97757" height="40" alt="Claude logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg" height="40" alt="Claude logo" />
   <img width="12" />
-  <img src="https://raw.githubusercontent.com/colin-woon/colin-woon/main/assets/antigravity.svg" height="40" alt="Antigravity logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/antigravity/antigravity-original.svg" height="40" alt="Antigravity logo" />
 </div>
 
 ---

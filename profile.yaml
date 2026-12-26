@@ -640,10 +640,10 @@ skills:
       devicon: "cloudflare/cloudflare-original.svg"
     - name: "Claude"
       asset_key: "claude"
-      icon_url: "https://cdn.simpleicons.org/claude/D97757"
+      devicon: "claude/claude-original.svg"
     - name: "Antigravity"
       asset_key: "antigravity"
-      icon_url: "https://raw.githubusercontent.com/colin-woon/colin-woon/main/assets/antigravity.svg"
+      devicon: "antigravity/antigravity-original.svg"
   top:
     - "Data Transformation"
     - "Dynamics 365 Finance & Operations"
