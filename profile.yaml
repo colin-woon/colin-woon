@@ -612,8 +612,39 @@ honors_and_awards:
     show_on_linkedin: false
     show_on_portfolio: false
 
-# LinkedIn "Skills" section + categorized stack for GitHub README / Portfolio
+# LinkedIn "Skills" section + categorized stack & shared icon list for GitHub README / Portfolio
 skills:
+  icons:
+    - name: "Python"
+      asset_key: "python"
+      devicon: "python/python-original.svg"
+    - name: "Go"
+      asset_key: "go"
+      devicon: "go/go-original-wordmark.svg"
+    - name: "TypeScript"
+      asset_key: "typescript"
+      devicon: "typescript/typescript-original.svg"
+    - name: "C"
+      asset_key: "c"
+      devicon: "c/c-original.svg"
+    - name: "C++"
+      asset_key: "cpp"
+      devicon: "cplusplus/cplusplus-original.svg"
+    - name: "PostgreSQL"
+      asset_key: "postgresql"
+      devicon: "postgresql/postgresql-original.svg"
+    - name: "SQLite"
+      asset_key: "sqlite"
+      devicon: "sqlite/sqlite-original.svg"
+    - name: "Docker"
+      asset_key: "docker"
+      devicon: "docker/docker-original.svg"
+    - name: "Next.js"
+      asset_key: "nextjs"
+      devicon: "nextjs/nextjs-original.svg"
+    - name: "Bash"
+      asset_key: "bash"
+      devicon: "bash/bash-original.svg"
   top:
     - "Data Transformation"
     - "Dynamics 365 Finance & Operations"
