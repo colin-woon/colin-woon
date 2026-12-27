@@ -32,92 +32,106 @@ I am starting a part-time BIT (Hons) in Business Analytics at OUM in January 202
 ## Experience
 
 ### Forward Deployed Engineer (Data) — ALPHV Technologies Sdn Bhd
-*Contract · May 2026 – Oct 2026 · Shah Alam, Selangor, Malaysia* (`1662 / 2,000 chars` · Visible on: LinkedIn, Portfolio)
+*Contract · May 2026 – Oct 2026 · Shah Alam, Selangor, Malaysia* (`1962 / 2,000 chars` · Visible on: LinkedIn, Portfolio)
 
 Deployed on a fixed-term contract to a multinational brewing group's SAP to Microsoft Dynamics 365 Finance and Operations (F&O) ERP data migration across 3 legal entities (Malaysia production, Malaysia & Singapore distribution), covering milestones DM4 through DM7.
 
-• Owned data transformation, validation, and migration readiness for 36 of 96 D365 entity types (~108 entity-level workloads) spanning finance (AR, AP, bank, open balances, local open balances), warehouse/inventory, customer, fixed assets, projects, pricing, and budgeting.
-• Worked with Microsoft and partner developers (India, China, Hong Kong) alongside MY/SG business users to turn functional requirements into D365 logic and load sequences.
-• Visited the client's physical warehouse to align inventory data models with actual storage operations and caught inventory discrepancies before migration.
-• Built and documented a reusable Power Query framework centralizing shared logic into external ".m" modules, adopted team-wide across 90+ entity workbooks (30+ owned directly).
-• Cut workbook refresh times from up to 40 minutes to 10 minutes (complex workloads) and minutes to seconds (standard workflows) by moving SharePoint API reads to synced OneDrive folders with parameterized paths, staying within the client's approved stack so it ran on IT-restricted laptops. Delivered by end of month 2, enabling a 3-person team (down from 7) to hit the client's planned blackout deadline.
-• Led Global Address master data standardization across all 3 companies and traced defect root causes across source systems, transformation pipelines, dependencies, and D365 configuration using Azure DevOps.
+• Owned data transformation, validation, and migration readiness for 36 of 96 D365 entity types (~108 entity-level workloads) across finance (AR, AP, bank, general ledger, open balances, local open balances), warehouse/inventory, customer, fixed assets, projects, pricing, and budgeting.  
+• Worked with Microsoft and partner developers (India, China, Hong Kong) alongside MY/SG business users and functional teams to turn business requirements into D365 transformation logic, cross-entity dependencies (customer, vendor, warehouse, inventory, project, fixed asset, financial), and load sequences.  
+• Visited the client's physical warehouse to match inventory data models to actual storage operations and caught inventory discrepancies before migration.  
+• Built and documented a reusable Power Query framework centralizing shared logic into external ".m" modules, adopted team-wide across 90+ entity workbooks (30+ owned directly).  
+• Cut workbook refresh times from up to 40 minutes to 10 minutes (complex workloads) and minutes to seconds (standard workflows) by moving SharePoint API reads to synced OneDrive folders with parameterized paths, staying within the client's approved stack for IT-restricted laptops. Delivered by end of month 2 so a 3-person team (down from 7) could hit the planned blackout deadline.  
+• Led Global Address master data standardization and validation across all 3 companies as reference data for customer, vendor, transportation, and dependent domains.  
+• Traced data defect root causes across source systems, transformation pipelines, dependency chains, and D365 configuration for pre-migration reconciliation and fixes, tracking work items and issues in Azure DevOps.
 
 **Skills:** Microsoft Dynamics 365 F&O, Power Query (M), Data Migration, Data Transformation, Root Cause Analysis, Stakeholder Management, Azure DevOps
 
 ### Curriculum Developer & Facilitator (K-Youth Data & AI) — 42 Kuala Lumpur
-*Contract · Apr 2026 – Jul 2026 · Kuala Lumpur, Malaysia* (`885 / 2,000 chars` · Visible on: LinkedIn, Portfolio)
+*Contract · Apr 2026 – Jul 2026 · Kuala Lumpur, Malaysia* (`857 / 2,000 chars` · Visible on: LinkedIn, Portfolio)
 
 Co-created and facilitated the 4-week 42 Kuala Lumpur K-Youth Development Program, "Build & Lead: Data, AI & Automation with Python".
 
-• Designed the Week 1 end-to-end Data Engineering ETL module using Python, Pydantic, and SQLite, enforcing Medallion Architecture across raw ingestion (Bronze), schema-validated transformation (Silver), SQLite warehouse loading (Gold), and post-load data quality auditing.
-• Authored the Week 4 Independent Project capstone specification requiring paired full-stack delivery combining data ingestion, practical AI features, engineering standards (Conventional Commits, linting, pinned dependencies), and live demo defense.
-• Split curriculum drafting across the team instead of editing one document sequentially, letting us hit a strict 20-day deadline.
+• Designed the Week 1 Data Engineering ETL module using Python, Pydantic, and SQLite, structured around Medallion Architecture: raw ingestion (Bronze), schema-validated transformation (Silver), SQLite warehouse loading (Gold), and post-load data quality audits.  
+• Wrote the Week 4 Independent Project capstone spec for paired full-stack delivery covering data ingestion, practical AI features, engineering standards (Conventional Commits, linting, pinned dependencies), and a live demo defense.  
+• Split curriculum drafting across the team instead of editing one document sequentially so we could hit a strict 20-day deadline.  
 • Facilitated a hands-on Git workshop twice across two cohorts alongside 42 Kuala Lumpur BOCALs.
 
 **Skills:** Python, ETL Pipelines, Medallion Architecture, Pydantic, SQLite, Curriculum Design, Technical Facilitation, Git
 
-### Contract Trip Leader & Facilitator — Big Ocean Dive
-*Contract · Jun 2025 – Jan 2026 · Malaysia & Thailand* (`437 / 2,000 chars` · Visible on: LinkedIn)
+### Trip Leader & Facilitator — Big Ocean Dive
+*Freelance · Jun 2025 – Jan 2026 · Malaysia & Thailand* (`500 / 2,000 chars` · Visible on: LinkedIn)
 
-Led international school students on International Baccalaureate (IB) outdoor fieldwork trips, handling safety and day-to-day activities.
+Led international school students on International Baccalaureate (IB) outdoor fieldwork trips on an ad-hoc, per-trip basis (typically 3–5 days per trip), handling safety and day-to-day activities.
 
-• Facilitated a 5D4N Redang Island experiential learning program (Jun–Jul 2025) and a 3D2N limestone/cave geology fieldwork excursion in Phang Nga & Namtok forest, Thailand for Year 8 international school students (Jan 2026).
+• Facilitated a 5D4N Redang Island experiential learning program (Jun–Jul 2025) and a 3D2N limestone and cave geology fieldwork excursion in Phang Nga & Namtok forest, Thailand for Year 8 international school students (Jan 2026).  
 • Completed outdoor facilitator training in Kuching, Sarawak (Oct 2025).
 
 **Skills:** Facilitation, Group Leadership, Risk Management, Fieldwork Coordination
 
 ### Swimming Instructor — Swim Life Academy
-*Part-time · Apr 2023 – Feb 2026 · Subang Jaya, Selangor, Malaysia* (`320 / 2,000 chars` · Visible on: LinkedIn)
+*Contract · Apr 2023 – Feb 2026 · Subang Jaya, Selangor, Malaysia* (`320 / 2,000 chars` · Visible on: LinkedIn)
 
-• Coached leisure and pre-competition swimming classes, adapting instruction across age groups and skill levels.
-• Served as main program coordinator for 3 consecutive annual swimming galas, handling event schedules, heat order, and poolside coordination.
+• Coached leisure and pre-competition swimming classes, adapting instruction across age groups and skill levels.  
+• Served as main program coordinator for 3 consecutive annual swimming galas, handling event schedules, heat order, and poolside coordination.  
 • Earned the International Life Saving (ILS) Certificate (2024).
 
 **Skills:** Coaching, Event Coordination, Communication
 
 ### Tech Intern — Newswav Sdn Bhd
-*Internship · Nov 2023 – Mar 2024 · Petaling Jaya, Selangor, Malaysia* (`492 / 2,000 chars` · Visible on: LinkedIn, Portfolio)
+*Internship · Nov 2023 – Mar 2024 · Petaling Jaya, Selangor, Malaysia* (`519 / 2,000 chars` · Visible on: LinkedIn, Portfolio)
 
-• Shipped production features in an agile Laravel/Vue.js MVC codebase with Jira ticket management.
-• Integrated a MySQL database with the Laravel backend and Vue.js frontend to build a pin highlight feature.
-• Improved mobile web experiences through responsive UI layouts in Vue.js using CSS Flexbox.
-• Configured local firewall rules and TCP ports to enable live mobile device testing during development.
-• Managed feature branches, pull requests, and code merges across agile sprint cycles.
+• Shipped production features in a Laravel and Vue.js codebase, tracking work with Jira tickets.  
+• Integrated a MySQL database with the Laravel backend and Vue.js frontend to build a pin highlight feature following MVC principles.  
+• Improved mobile web layouts with responsive UI components in Vue.js using CSS Flexbox.  
+• Configured local firewall rules and TCP ports to test web builds directly on mobile devices during development.  
+• Worked in agile sprints, managing feature branches, pull requests, and code merges.
 
 **Skills:** Laravel, Vue.js, MySQL, CSS Flexbox, Jira, Git
 
 ### Operation Executive cum Purchaser — Memorie Cafe
-*Full-time · Aug 2022 – Mar 2023 · Kuala Lumpur, Malaysia* (`834 / 2,000 chars` · Visible on: LinkedIn, Portfolio)
+*Full-time · Aug 2022 – Mar 2023 · Kuala Lumpur, Malaysia* (`1190 / 2,000 chars` · Visible on: LinkedIn, Portfolio)
 
-Managed purchasing, cost analysis, and multi-outlet operations across a 5-outlet F&B group and its central kitchen.
+Memorie Cafe (since closed) grew to 5 Klang Valley outlets and a central kitchen as Malaysia's first Eurasian franchise restaurant, winning 2022 World Top Gourmet Awards for Best Eurasian Cuisine and Top Portuguese Tarts.
 
-• Built daily outlet purchase cost and departmental profit analyses in Google Sheets using data exported from SQL Accounting and the Dinlr POS system.
-• Handled stock purchasing across all outlets and the central kitchen, and planned equipment procurement for new outlet launches.
-• Administered SQL Accounting workflows including invoice processing, data entry, stock group setup, and maintenance of 90+ stock items.
-• Managed 130+ operational, management, and supplier WhatsApp groups, coordinated central-kitchen-to-outlet logistics, and maintained vendor relationships.
-• Participated in upper management meetings to propose operational improvements and trained new hires on bar SOPs and beverage quality control.
+• Built daily outlet purchase cost and departmental profit analyses in Google Sheets using data exported from SQL Accounting and the Dinlr POS system.  
+• Handled stock purchasing for the kitchen and beverage departments across all 5 outlets and the central kitchen.  
+• Planned and purchased restaurant equipment and utensils for new outlet setups.  
+• Set up and calibrated coffee machines and bar equipment.  
+• Trained new hires on bar SOPs and beverage quality control.  
+• Administered SQL Accounting workflows including invoice processing, data entry, stock group setup, and maintaining 90+ stock items.  
+• Managed 130+ operations, management, and supplier WhatsApp groups using labels and quick replies to keep ordering organized.  
+• Coordinated stock logistics from the central kitchen to each outlet.  
+• Managed ongoing supplier relationships for kitchen and beverage stock.  
+• Joined upper management meetings to propose improvements and fixes for restaurant operations.
 
 **Skills:** Business Analysis, Google Sheets, SQL Accounting, Procurement, Operations Management, Inventory Control
 
 ### Senior Barista & Service Crew — Memorie Cafe
-*Full-time · Sep 2020 – Jul 2022 · Kuala Lumpur, Malaysia* (`457 / 2,000 chars` · Visible on: LinkedIn)
+*Part-time · Sep 2020 – Jul 2022 · Kuala Lumpur, Malaysia* (`954 / 2,000 chars` · Visible on: LinkedIn)
 
-• Coordinated front-of-house staff with the culinary team and trained line staff on grooming, food, and beverage preparation standards.
-• Managed dine-in, takeaway, and delivery service flow alongside real-time stock availability and beverage SOP improvements.
-• Gathered feedback from regular customers and tailored beverage preparation to individual preferences.
+Founded in 2016, Memorie Cafe (since closed) served Eurasian cuisine combining Portuguese, Dutch, British, Chinese, Malay, Indian, and Peranakan dishes alongside house-blended teas and specialty coffee.
+
+• Coordinated front-of-house staff with the culinary team to keep service and kitchen handoffs smooth.  
+• Planned day-to-day use of manpower, food, and bar materials allocated by management.  
+• Trained line staff on grooming, food, and beverage preparation standards.  
+• Resolved customer issues and concerns, escalating to the supervisor, Head Chef, or Head Barista when needed.  
+• Managed dine-in, takeaway, and delivery service flow alongside real-time stock availability.  
+• Covered barista shifts including daily coffee calibration, stock counts, and beverage SOP updates.  
+• Gathered feedback from regular customers and tailored drinks to their preferences.  
 • Awarded Most Improvement Award at Memorie Cafe's 7th Anniversary Annual Dinner (Mar 2022).
 
 **Skills:** Operations Coordination, Staff Training, Customer Service, Quality Control
 
 ### IT Development & Support — Kewdoo
-*Internship · May 2022 – Jul 2022 · Kuala Lumpur, Malaysia* (`454 / 2,000 chars` · Visible on: LinkedIn, Portfolio)
+*Internship · May 2022 – Jul 2022 · Kuala Lumpur, Malaysia* (`547 / 2,000 chars` · Visible on: LinkedIn, Portfolio)
 
-Split time between mobile development and on-site POS support at an F&B IT provider (Dinlr POS, queue management, custom enterprise mobile apps).
+Kewdoo provides F&B IT systems including Dinlr POS, queue management software, and custom enterprise mobile apps. Gained exposure to both software development and business development during the internship.
 
-• Refactored an existing client codebase toward clean architecture using Dart and built frontend interactions and UI in Flutter.
-• Assisted with network routing for EPSON receipt printers during on-site Dinlr POS deployments.
-• Tested REST APIs with Postman and managed tasks using Git, Jira, and Bitbucket.
+• Refactored an existing client codebase toward clean architecture in Dart.  
+• Built frontend app interactions and UI in Flutter.  
+• Assisted with network routing for EPSON receipt printers during on-site Dinlr POS setups.  
+• Tested REST APIs with Postman.  
+• Used Git, Jira, and Bitbucket to break project work into smaller, manageable tasks.
 
 **Skills:** Flutter, Dart, REST APIs, Postman, Jira, Git
 

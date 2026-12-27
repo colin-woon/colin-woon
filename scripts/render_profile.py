@@ -38,6 +38,19 @@ def fmt_range(start: str | None, end: str | None, current: bool = False) -> str:
     return s if s == e else f"{s} – {e}"
 
 
+def fmt_markdown_breaks(text: str) -> str:
+    """Add Markdown hard line breaks so consecutive '• ' bullets stay on separate lines."""
+    raw_lines = text.splitlines()
+    out: list[str] = []
+    for idx, line in enumerate(raw_lines):
+        next_line = raw_lines[idx + 1] if idx + 1 < len(raw_lines) else ""
+        if line.strip() and next_line.strip():
+            out.append(f"{line.rstrip()}  ")
+        else:
+            out.append(line.rstrip())
+    return "\n".join(out)
+
+
 def render_profile_md(data: dict) -> str:
     p = data["profile"]
     lines: list[str] = [
@@ -81,7 +94,7 @@ def render_profile_md(data: dict) -> str:
             f"### {role['title']} — {role['company']}",
             f"*{role.get('employment_type', '')} · {dates} · {role.get('location', '')}* (`{len(desc)} / 2,000 chars`{flag_str})",
             "",
-            desc,
+            fmt_markdown_breaks(desc),
             "",
             f"**Skills:** {', '.join(role.get('skills', []))}",
             "",
