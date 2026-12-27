@@ -59,12 +59,12 @@ Co-created and facilitated the 4-week 42 Kuala Lumpur K-Youth Development Progra
 **Skills:** Python, ETL Pipelines, Medallion Architecture, Pydantic, SQLite, Curriculum Design, Technical Facilitation, Git
 
 ### Trip Leader & Facilitator — Big Ocean Dive
-*Freelance · Jun 2025 – Jan 2026 · Malaysia & Thailand* (`565 / 2,000 chars` · Visible on: LinkedIn)
+*Freelance · Jun 2025 – Jan 2026 · Malaysia & Thailand* (`727 / 2,000 chars` · Visible on: LinkedIn)
 
-Led international school students on International Baccalaureate (IB) outdoor fieldwork trips on an ad-hoc, per-trip basis (typically 3–5 days per trip), handling safety and day-to-day activities.
+Worked on an ad-hoc, per-trip basis (typically 3–5 days per trip) as a trip leader under the trip captain, supporting safety and day-to-day activities on International Baccalaureate (IB) outdoor fieldwork trips for international school students.
 
-• Facilitated a 5D4N Redang Island experiential learning program (Jun–Jul 2025) and a 3D2N limestone and cave geology fieldwork trip in Phang Nga & Namtok forest, Thailand for Year 8 international school students (Jan 2026).  
-• Completed outdoor facilitator training in Kuching, Sarawak (Oct 2025) alongside a student cultural exposure program at Annah Rais Longhouse.
+• Facilitated student groups as a trip leader across Malaysia and Thailand: a 5D4N experiential learning program on Redang Island (Jun–Jul 2025), a cultural exposure program at Annah Rais Longhouse in Kuching, Sarawak (Oct 2025), and a 3D2N limestone and cave geology fieldwork trip in Phang Nga & Namtok forest, Thailand for Year 8 students (Jan 2026).  
+• Completed facilitator training programs covering risk management, handling students, and running group activities and games.
 
 **Skills:** Facilitation, Group Leadership, Risk Management, Fieldwork Coordination
 
@@ -140,53 +140,72 @@ Kewdoo provides F&B IT systems including Dinlr POS, queue management software, a
 ## Education
 
 ### Open University Malaysia
-**Bachelor of Information Technology (Hons)**, Business Analytics (Jan 2027 – Present) · **Grade:** In progress (Part-time; shortened via credit transfers)
+**Bachelor of Information Technology (Hons)**, Business Analytics (Sep 2026 – Present) · **Grade:** In progress (Part-time; shortened via credit transfers)
 
-Part-time honours degree specializing in Business Analytics (January 2027 intake, Petaling Jaya Learning Centre).
+In progress (Part-time; shortened via credit transfers)
 
 ### 42 Kuala Lumpur
-**Competency in Computer Science (42 Core Program)**, Computer Science (Jun 2024 – May 2026) · **Grade:** Graduate
+**Competency in Computer Science (42 Core Program)**, Computer Science (Jun 2024 – May 2026) · **Grade:** Developer Level 14
 
-Peer-reviewed, self-directed software and systems engineering curriculum covering C, C++, Docker infrastructure, networking, and full-stack architecture. (Completed 42KL Piscine Bootcamp in Jul–Aug 2023.)
+Peer-reviewed, self-directed software and systems engineering curriculum covering C, C++, Docker infrastructure, networking, and full-stack architecture.
 
 ### Asia Pacific University of Technology & Innovation (APU / APIIT)
 **Diploma in Information and Communications Technology**, Data Informatics (May 2020 – Sep 2022) · **Grade:** CGPA 3.84 / 4.00
 
 Specialism in Data Informatics.
 
-### SMK Seri Sentosa
-**Sijil Pelajaran Malaysia (SPM)**, Pure Science (Jan 2014 – Dec 2018) · **Grade:** Straight As (4 A+, 4 A, 1 A-)
+### 42 Kuala Lumpur
+**Piscine Bootcamp**, Computer Programming (Jul 2023 – Aug 2023) · **Grade:** Lvl 8
 
-Pure Science stream (9 subjects: A+ in Mathematics, Chemistry, Physics, Biology). Awarded Best Physics SPM Score and Best Biology SPM Score.
+42KL Piscine, an intensive 26-day coding bootcamp, this program has no classes and lecturers, it fully embraces peer to peer learning, the projects consist of recreating standard C library functions. You can view my attempt on my github! Takeaways from the program:  
+• Unix-commands and Git  
+• Software development best practices and being rigorous  
+• C programming (pointers, arrays, functions, structures, header files)  
+• Learning how to utilize ChatGPT  
+• Creating Makefile and libraries  
+• Learning how to learn  
+• Perseverance and grit
+
+### SMK Seri Sentosa
+**Sijil Pelajaran Malaysia (SPM)**, Pure Science (2018 – 2019) · **Grade:** Straight As (4A+, 4A, 1A-)
+
+Pure Science stream (9 subjects: A+ in Mathematics, Chemistry, Physics, Biology). Awarded Best Physics SPM Score and Best Biology SPM Score in School.
+
+**Activities & Societies:**
+- Vice-Director for International Understanding Day event in 2019 with around 200 Pax audience held in HELP College of Arts & Technology
+- Basketball School Team Captain, Gold-medalist in MSSWPKL 2019
+- Sports House Secretary
+- Class Treasurer
 
 ---
 
 ## Licenses & Certifications
 
-- **Introduction to Model Context Protocol** — Anthropic (Claude Academy) (2026)
-- **Postman API Fundamentals Student Expert** — Postman (2025)
-- **HCCDA - Tech Essentials** — Huawei Cloud (2025)
+- **42 Cursus - Developer - Level 14** — 42 (Issued Dec 2026 · ID `15625`) · [Verify](https://www.credly.com/badges/df15eece-3cde-47d0-bbc8-01273bdeac65)
+- **Claude Academy: Introduction to Model Context Protocol** — Anthropic (Issued Sep 2026 · ID `8d2949533cd9513c23552bba7914eeea`) · [Verify](https://academy.claude.com/verify/8d2949533cd9513c23552bba7914eeea)
+- **HCCDA - Tech Essentials Certification** — Huawei (Issued May 2025 – Expires May 2028)
+- **Postman API Fundamentals Student Expert** — Postman (Issued May 2025 · ID `68185e0a0e1f1019f3248557`) · [Verify](https://api.badgr.io/public/assertions/ZS5iiwEZTxeTHZJ6pDOgKw)
 
 ---
 
 ## Projects
 
-### Brain2 — Cross-AI Remote MCP Server (Dec 2026) · *[LinkedIn, Portfolio]*
+### Brain2 — Cross-AI Remote MCP Server (Dec 2026) · *[Portfolio]*
 Live personal remote MCP memory server deployed on Cloudflare Workers with D1 (SQLite), used daily across Claude, ChatGPT, and Gemini. Shipped across 4 phased PRs with CI tests and auto-deploy on merge: GitHub OAuth allowlist, FTS5 full-text search, optimistic concurrency via if_version, and async one-way GitHub backup (15-minute cron retries, per-path sync locks, Conventional Commit logs). Kept storage as plain Markdown and SQLite FTS5 instead of embeddings or LLM extraction, so it stays fast to search and easy to inspect.
 
 **Stack:** TypeScript, Cloudflare Workers, Cloudflare D1 (SQLite FTS5), OAuth 2.0, MCP, GitHub Actions
 
-### ft_transcendence — 42 Overflow (Feb 2026 – May 2026) · *[LinkedIn, Portfolio]*
+### ft_transcendence — 42 Overflow (Feb 2026 – May 2026) · *[Portfolio]*
 42 Core Program capstone: a secure social and Q&A platform for the 42 Network. As Tech Lead, designed repository structure, multi-service boundaries (Next.js, Go, Quarkus, FastAPI), and standardized 4 dev environments with Docker Compose. Built and owned the real-time SSE chat backend in Go (SSE + HTTP POST over WebSockets, contract-first OpenAPI with oapi-codegen, sqlc typed SQL over PostgreSQL, transactional friendship state machine) and the Next.js/Zustand chat & friends UI (~2.6k lines). Authored 52/61 commits to services/chat and was top contributor overall (~198/554 commits).
 
 **Stack:** Go, Next.js, React, TypeScript, PostgreSQL, sqlc, OpenAPI, SSE, Docker Compose
 
-### AmDash — Data Quality Stewardship Platform (2025) · *[LinkedIn, Portfolio]*
+### AmDash — Data Quality Stewardship Platform (2025) · *[Portfolio]*
 Data quality issue tracker for data stewardship teams, with an analytics dashboard, root-cause workflows, and vector search to catch duplicate defect reports.
 
 **Stack:** Next.js, FastAPI, Firebase, Vector Search
 
-### Inception — Multi-Container Docker Infrastructure (Feb 2026) · *[LinkedIn, Portfolio]*
+### Inception — Multi-Container Docker Infrastructure (Feb 2026) · *[Portfolio]*
 Solo 42KL infrastructure project: built 8 custom Debian/Alpine Dockerfiles orchestrated with Docker Compose on an isolated bridge network — NGINX HTTPS reverse proxy with subdomain routing, WordPress + php-fpm, MariaDB, Redis object cache, Adminer, cAdvisor, and Uptime Kuma, with idempotent PID 1 lifecycles, non-root services, and file-based Docker secrets.
 
 **Stack:** Docker, Docker Compose, Nginx, MariaDB, Redis, TLS 1.2/1.3
