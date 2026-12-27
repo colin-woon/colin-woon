@@ -151,10 +151,10 @@ experience:
       - "Risk Management"
       - "Fieldwork Coordination"
     description: |
-      Led international school students on International Baccalaureate (IB) outdoor fieldwork trips on an ad-hoc, per-trip basis (typically 3–5 days per trip), handling safety and day-to-day activities.
+      Worked on an ad-hoc, per-trip basis (typically 3–5 days per trip) as a trip leader under the trip captain, supporting safety and day-to-day activities on International Baccalaureate (IB) outdoor fieldwork trips for international school students.
 
-      • Facilitated a 5D4N Redang Island experiential learning program (Jun–Jul 2025) and a 3D2N limestone and cave geology fieldwork excursion in Phang Nga & Namtok forest, Thailand for Year 8 international school students (Jan 2026).
-      • Completed outdoor facilitator training in Kuching, Sarawak (Oct 2025).
+      • Facilitated student groups as a trip leader across Malaysia and Thailand: a 5D4N experiential learning program on Redang Island (Jun–Jul 2025), a cultural exposure program at Annah Rais Longhouse in Kuching, Sarawak (Oct 2025), and a 3D2N limestone and cave geology fieldwork trip in Phang Nga & Namtok forest, Thailand for Year 8 students (Jan 2026).
+      • Completed facilitator training programs covering risk management, handling students, and running group activities and games.
 
   - company: "Swim Life Academy"
     asset_key: "swimlife"
@@ -294,11 +294,11 @@ education:
     asset_key: "oum"
     degree: "Bachelor of Information Technology (Hons)"
     field_of_study: "Business Analytics"
-    start_date: "2027-01"
-    end_date: "2030-01"
+    start_date: "2026-09"
+    end_date: "2031-01"
     current: true
     grade: "In progress (Part-time; shortened via credit transfers)"
-    description: "Part-time honours degree specializing in Business Analytics (January 2027 intake, Petaling Jaya Learning Centre)."
+    description: "In progress (Part-time; shortened via credit transfers)"
     show_on_linkedin: true
     show_on_portfolio: true
 
@@ -309,8 +309,8 @@ education:
     start_date: "2024-06"
     end_date: "2026-05"
     current: false
-    grade: "Graduate"
-    description: "Peer-reviewed, self-directed software and systems engineering curriculum covering C, C++, Docker infrastructure, networking, and full-stack architecture. (Completed 42KL Piscine Bootcamp in Jul–Aug 2023.)"
+    grade: "Developer Level 14"
+    description: "Peer-reviewed, self-directed software and systems engineering curriculum covering C, C++, Docker infrastructure, networking, and full-stack architecture."
     show_on_linkedin: true
     show_on_portfolio: true
 
@@ -326,31 +326,67 @@ education:
     show_on_linkedin: true
     show_on_portfolio: true
 
+  - school: "42 Kuala Lumpur"
+    asset_key: "42kl"
+    degree: "Piscine Bootcamp"
+    field_of_study: "Computer Programming"
+    start_date: "2023-07"
+    end_date: "2023-08"
+    current: false
+    grade: "Lvl 8"
+    description: |
+      42KL Piscine, an intensive 26-day coding bootcamp, this program has no classes and lecturers, it fully embraces peer to peer learning, the projects consist of recreating standard C library functions. You can view my attempt on my github! Takeaways from the program:
+      • Unix-commands and Git
+      • Software development best practices and being rigorous
+      • C programming (pointers, arrays, functions, structures, header files)
+      • Learning how to utilize ChatGPT
+      • Creating Makefile and libraries
+      • Learning how to learn
+      • Perseverance and grit
+    show_on_linkedin: true
+    show_on_portfolio: false
+
   - school: "SMK Seri Sentosa"
     asset_key: "smkss"
     degree: "Sijil Pelajaran Malaysia (SPM)"
     field_of_study: "Pure Science"
-    start_date: "2014-01"
-    end_date: "2018-12"
+    start_date: "2018"
+    end_date: "2019"
     current: false
-    grade: "Straight As (4 A+, 4 A, 1 A-)"
-    description: "Pure Science stream (9 subjects: A+ in Mathematics, Chemistry, Physics, Biology). Awarded Best Physics SPM Score and Best Biology SPM Score."
+    grade: "Straight As (4A+, 4A, 1A-)"
+    activities:
+      - "Vice-Director for International Understanding Day event in 2019 with around 200 Pax audience held in HELP College of Arts & Technology"
+      - "Basketball School Team Captain, Gold-medalist in MSSWPKL 2019"
+      - "Sports House Secretary"
+      - "Class Treasurer"
+    description: "Pure Science stream (9 subjects: A+ in Mathematics, Chemistry, Physics, Biology). Awarded Best Physics SPM Score and Best Biology SPM Score in School."
     show_on_linkedin: true
     show_on_portfolio: false
 
 # LinkedIn "Licenses & Certifications" section
 certifications:
-  - name: "Introduction to Model Context Protocol"
-    issuer: "Anthropic (Claude Academy)"
-    issue_date: "2026"
+  - name: "42 Cursus - Developer - Level 14"
+    issuer: "42"
+    issue_date: "2026-12"
+    credential_id: "15625"
+    credential_url: "https://www.credly.com/badges/df15eece-3cde-47d0-bbc8-01273bdeac65"
+    show_on_linkedin: true
+  - name: "Claude Academy: Introduction to Model Context Protocol"
+    issuer: "Anthropic"
+    issue_date: "2026-09"
+    credential_id: "8d2949533cd9513c23552bba7914eeea"
+    credential_url: "https://academy.claude.com/verify/8d2949533cd9513c23552bba7914eeea"
+    show_on_linkedin: true
+  - name: "HCCDA - Tech Essentials Certification"
+    issuer: "Huawei"
+    issue_date: "2025-05"
+    expiry_date: "2028-05"
     show_on_linkedin: true
   - name: "Postman API Fundamentals Student Expert"
     issuer: "Postman"
-    issue_date: "2025"
-    show_on_linkedin: true
-  - name: "HCCDA - Tech Essentials"
-    issuer: "Huawei Cloud"
-    issue_date: "2025"
+    issue_date: "2025-05"
+    credential_id: "68185e0a0e1f1019f3248557"
+    credential_url: "https://api.badgr.io/public/assertions/ZS5iiwEZTxeTHZJ6pDOgKw"
     show_on_linkedin: true
 
 # Projects (full catalog for Portfolio & CV; toggle show_on_portfolio / show_on_linkedin independently)
@@ -361,7 +397,7 @@ projects:
     category: "AI & Serverless Infrastructure"
     repo_url: "https://github.com/colin-woon/brain2"
     blog_url: "#/blog/brain2-mcp"
-    show_on_linkedin: true
+    show_on_linkedin: false
     show_on_portfolio: true
     featured_on_github: true
     stack:
@@ -381,7 +417,7 @@ projects:
     role: "Tech Lead (Team of 5)"
     score: "125/100"
     repo_url: "https://github.com/colin-woon/7.0_ft_transcendence"
-    show_on_linkedin: true
+    show_on_linkedin: false
     show_on_portfolio: true
     featured_on_github: true
     stack:
@@ -403,7 +439,7 @@ projects:
     category: "Data Governance & Analytics"
     award: "42 × AmBank HackLab — Top 5 Finalist"
     repo_url: "https://github.com/colin-woon/ambank_hackathon_2025"
-    show_on_linkedin: true
+    show_on_linkedin: false
     show_on_portfolio: true
     featured_on_github: true
     stack:
@@ -420,7 +456,7 @@ projects:
     category: "Infrastructure & DevOps"
     score: "125/100"
     repo_url: "https://github.com/colin-woon/6.1_inception"
-    show_on_linkedin: true
+    show_on_linkedin: false
     show_on_portfolio: true
     featured_on_github: false
     stack:
@@ -569,7 +605,7 @@ honors_and_awards:
     issuer: "UST"
     date: "2025-09"
     project: "QuantumBaes"
-    show_on_linkedin: true
+    show_on_linkedin: false
     show_on_portfolio: true
   - title: "IOTA Malaysia Hackathon 2025"
     asset_key: "iota_2025"

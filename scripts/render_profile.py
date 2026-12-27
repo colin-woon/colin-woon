@@ -108,13 +108,25 @@ def render_profile_md(data: dict) -> str:
             f"### {edu['school']}",
             f"**{edu['degree']}**, {edu.get('field_of_study', '')} ({dates}){grade}",
             "",
-            (edu.get("description") or "").strip(),
+            fmt_markdown_breaks((edu.get("description") or "").strip()),
             "",
         ])
+        if edu.get("activities"):
+            lines.append("**Activities & Societies:**")
+            for act in edu["activities"]:
+                lines.append(f"- {act}")
+            lines.append("")
 
     lines.extend(["---", "", "## Licenses & Certifications", ""])
     for cert in data.get("certifications", []):
-        lines.append(f"- **{cert['name']}** — {cert['issuer']} ({cert.get('issue_date', '')})")
+        issued = fmt_date(cert.get("issue_date")) if cert.get("issue_date") else ""
+        expiry = f" – Expires {fmt_date(cert['expiry_date'])}" if cert.get("expiry_date") else ""
+        meta_parts = [f"Issued {issued}{expiry}" if issued else ""]
+        if cert.get("credential_id"):
+            meta_parts.append(f"ID `{cert['credential_id']}`")
+        meta = " · ".join(p for p in meta_parts if p)
+        url_part = f" · [Verify]({cert['credential_url']})" if cert.get("credential_url") else ""
+        lines.append(f"- **{cert['name']}** — {cert['issuer']} ({meta}){url_part}")
     lines.append("")
 
     lines.extend(["---", "", "## Projects", ""])
