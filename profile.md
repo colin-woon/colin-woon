@@ -59,12 +59,12 @@ Co-created and facilitated the 4-week 42 Kuala Lumpur K-Youth Development Progra
 **Skills:** Python, ETL Pipelines, Medallion Architecture, Pydantic, SQLite, Curriculum Design, Technical Facilitation, Git
 
 ### Trip Leader & Facilitator — Big Ocean Dive
-*Freelance · Jun 2025 – Jan 2026 · Malaysia & Thailand* (`500 / 2,000 chars` · Visible on: LinkedIn)
+*Freelance · Jun 2025 – Jan 2026 · Malaysia & Thailand* (`565 / 2,000 chars` · Visible on: LinkedIn)
 
 Led international school students on International Baccalaureate (IB) outdoor fieldwork trips on an ad-hoc, per-trip basis (typically 3–5 days per trip), handling safety and day-to-day activities.
 
-• Facilitated a 5D4N Redang Island experiential learning program (Jun–Jul 2025) and a 3D2N limestone and cave geology fieldwork excursion in Phang Nga & Namtok forest, Thailand for Year 8 international school students (Jan 2026).  
-• Completed outdoor facilitator training in Kuching, Sarawak (Oct 2025).
+• Facilitated a 5D4N Redang Island experiential learning program (Jun–Jul 2025) and a 3D2N limestone and cave geology fieldwork trip in Phang Nga & Namtok forest, Thailand for Year 8 international school students (Jan 2026).  
+• Completed outdoor facilitator training in Kuching, Sarawak (Oct 2025) alongside a student cultural exposure program at Annah Rais Longhouse.
 
 **Skills:** Facilitation, Group Leadership, Risk Management, Fieldwork Coordination
 
