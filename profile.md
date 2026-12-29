@@ -15,13 +15,13 @@ Forward Deployed & Product Engineer. I look at how teams work, find where the pr
 - **GitHub:** https://github.com/colin-woon
 - **LinkedIn:** https://www.linkedin.com/in/colin-woon
 
-## About (2481 / 2,600 chars)
+## About (2544 / 2,600 chars)
 
 I like work where I can talk to the people actually using a system, see where their process slows down, and build the fix myself.
 
 I didn't take a straight path into engineering. I did my IT diploma in Data Informatics during COVID online classes, found lectures hard to learn from, and leaned into F&B instead. At a 5-outlet F&B group, I went from part-timer to full-time to management as the key purchaser. When we set up new outlets, I sourced the bar corner items, planned the layout and service flow, calibrated the coffee machines and espresso, trained the baristas, and tracked daily outlet costs and profits across SQL Accounting, Dinlr POS, and Google Sheets. By 21, I was sitting right in the middle of suppliers and store operations keeping stock moving whenever things got tight, which made me realize I wanted to go back to tech and fix operational bottlenecks with actual systems.
 
-Instead of jumping straight into a degree, I spent two years at 42 Kuala Lumpur, a zero-teacher, peer-reviewed computer science program with no lectures or hand-holding. Learning by building from scratch finally made engineering click: I built a Unix shell in C, an HTTP/1.1 web server in C++98, multi-container Docker infrastructure, and led a 5-person team on our full-stack capstone. During those same two years, I joined 11 hackathons (5 podiums), which taught me how to define a real problem, cut scope to an MVP, and pitch under pressure. On the side, coaching swimming taught me how to break concepts down step by step, and leading IB international school fieldwork trips with Big Ocean Dive showed me how hands-on experiential learning makes ideas stick. Both carried straight into co-creating 42KL's 4-week K-Youth Data & AI program and running Git workshops across two cohorts.
+Instead of jumping straight into a degree, I spent two years at 42 Kuala Lumpur, a zero-teacher, peer-reviewed computer science program with no lectures or hand-holding. Learning by building from scratch finally made engineering click: I built a Unix shell in C, an HTTP/1.1 web server in C++98, multi-container Docker infrastructure, and led a 5-person team on our full-stack capstone. During those same two years, I joined 9 hackathons and placed in 6 of them (including 1 Champion and three 2nd-place finishes), which taught me how to define a real problem, cut scope to an MVP, and pitch under pressure. On the side, coaching swimming taught me how to break concepts down step by step, and leading IB international school fieldwork trips with Big Ocean Dive showed me how hands-on experiential learning makes ideas stick. Both carried straight into co-creating 42KL's 4-week K-Youth Data & AI program and running Git workshops across two cohorts.
 
 On my last contract with ALPHV Technologies, I worked as a Forward Deployed Engineer on a SAP-to-Dynamics 365 F&O migration for a multinational brewing group across 3 legal entities in Malaysia and Singapore. I owned 36 of 96 entity types (about 108 workloads), walked the physical warehouse to reconcile inventory data, and built a modular Power Query framework adopted across 90+ workbooks that cut complex refreshes from 40 minutes to 10 on IT-restricted laptops.
 
@@ -200,10 +200,10 @@ Live personal remote MCP memory server deployed on Cloudflare Workers with D1 (S
 
 **Stack:** Go, Next.js, React, TypeScript, PostgreSQL, sqlc, OpenAPI, SSE, Docker Compose
 
-### AmDash — Data Quality Stewardship Platform (2025) · *[Portfolio]*
-Data quality issue tracker for data stewardship teams, with an analytics dashboard, root-cause workflows, and vector search to catch duplicate defect reports.
+### AmDash — Data Quality Stewardship Platform (Jul 2025 – Aug 2025) · *[Portfolio]*
+Data quality issue tracker for data stewardship teams, with an analytics dashboard (impact-vs-effort, RCA, urgent follow-ups), root-cause workflows, and ChromaDB vector search to catch duplicate defect reports. Built the Next.js analytics dashboards, issue tracking views, and Firestore seed data (77/213 commits).
 
-**Stack:** Next.js, FastAPI, Firebase, Vector Search
+**Stack:** Next.js, TypeScript, FastAPI, ChromaDB, Firebase
 
 ### Inception — Multi-Container Docker Infrastructure (Feb 2026) · *[Portfolio]*
 Solo 42KL infrastructure project: built 8 custom Debian/Alpine Dockerfiles orchestrated with Docker Compose on an isolated bridge network — NGINX HTTPS reverse proxy with subdomain routing, WordPress + php-fpm, MariaDB, Redis object cache, Adminer, cAdvisor, and Uptime Kuma, with idempotent PID 1 lifecycles, non-root services, and file-based Docker secrets.
@@ -211,29 +211,29 @@ Solo 42KL infrastructure project: built 8 custom Debian/Alpine Dockerfiles orche
 **Stack:** Docker, Docker Compose, Nginx, MariaDB, Redis, TLS 1.2/1.3
 
 ### QuantumBaes — Quantum-Hybrid Deepfake Audio Detector (Sep 2025)
-Quantum-hybrid AI model for deepfake audio detection built in 24 hours; won Regional Champion at UST Malaysia D3CODE and advanced to the Global Finals.
+Two-person 24-hour build: quantum-hybrid deepfake audio detector (4-qubit PennyLane VQC on a PyTorch 1D CNN) that matched a classical CNN at 98.33% test accuracy with 89.2% fewer trainable parameters (8,656 vs. 80,321). Authored the ML training pipeline, Flask model integration, and React comparison UI (36/64 commits); won Malaysia Regional Champion and reached Global Finals.
 
-**Stack:** PyTorch, PennyLane, Flask, React
+**Stack:** PyTorch, PennyLane, Flask, React, TypeScript
 
 ### IOTIX — Anti-Scalping Verified Ticketing (Jul 2025)
-Anti-scalping ticketing prototype binding event tickets to verified identities using facial recognition and IOTA Move smart contracts.
+Anti-scalping ticketing prototype binding Dual-NFT tickets to biometric-verified Decentralized Identifiers (DIDs) via AWS Rekognition and IOTA Move smart contracts. Contributed frontend landing/auth UI, pair-programmed on integration, and led product scope and pitching; placed 2nd at Malaysia Blockchain Week.
 
-**Stack:** IOTA, Move, AWS Rekognition, Supabase
+**Stack:** IOTA, Move, React, AWS Rekognition, Supabase
 
 ### LibQT — HMM Quantitative Trading Backtester (Apr 2025)
-Beginner-friendly quantitative trading backtesting framework using Hidden Markov Models on on-chain market data.
+Primary author (35/38 commits) of a Python quantitative trading backtesting framework using Hidden Markov Models on on-chain crypto data (CryptoQuant, Glassnode, Coinglass via cybotrade.rs), with automated feature selection, AIC/BIC state tuning, permutation tests, and stability checks.
 
-**Stack:** Python, Pandas, Hidden Markov Models
+**Stack:** Python, Pandas, Hidden Markov Models, cybotrade.rs
 
 ### Databaes — Private Blockchain Document Sharing (Jan 2025)
-Private blockchain secure document sharing prototype built in 48 hours using Hyperledger Fabric and IPFS.
+Permissioned document-sharing prototype combining Hyperledger Fabric, IPFS, AES-256-CBC encryption, and k-of-n Shamir Secret Sharing so no single server can decrypt shared files. Led product scope, pair-programming, and pitching; placed 2nd out of 557 entrants (10 finalists).
 
-**Stack:** Hyperledger Fabric, IPFS, Next.js, MongoDB
+**Stack:** Hyperledger Fabric, IPFS, Shamir Secret Sharing, Node.js, Express
 
 ### DermaDAO — Quadratic Funding Charity Platform (Apr 2025)
-Transparent charity funding platform using quadratic funding; finished 5th out of ~300 teams and was the only Blockchain & Fintech project in the Top 10.
+Transparent charity funding platform using quadratic funding and ERC-4337 account abstraction on Scroll L2. Built the preliminary Next.js full-stack app, ethers.js contract integration, and API routes (58/61 commits) plus the finals corporate funding pool and charity dashboards (38/78 commits); finished 5th out of ~300 teams.
 
-**Stack:** Blockchain, Quadratic Funding
+**Stack:** Next.js, TypeScript, Solidity, Scroll L2, ERC-4337, PostgreSQL
 
 ### HTTP/1.1 Web Server in C++98 (Nov 2025)
 Custom HTTP/1.1 web server built from scratch in C++98 supporting GET/POST/DELETE, CGI execution, and >99.5% availability under siege stress tests, with automated request-parsing and CGI test suites.

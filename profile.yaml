@@ -50,7 +50,7 @@ profile:
 
     I didn't take a straight path into engineering. I did my IT diploma in Data Informatics during COVID online classes, found lectures hard to learn from, and leaned into F&B instead. At a 5-outlet F&B group, I went from part-timer to full-time to management as the key purchaser. When we set up new outlets, I sourced the bar corner items, planned the layout and service flow, calibrated the coffee machines and espresso, trained the baristas, and tracked daily outlet costs and profits across SQL Accounting, Dinlr POS, and Google Sheets. By 21, I was sitting right in the middle of suppliers and store operations keeping stock moving whenever things got tight, which made me realize I wanted to go back to tech and fix operational bottlenecks with actual systems.
 
-    Instead of jumping straight into a degree, I spent two years at 42 Kuala Lumpur, a zero-teacher, peer-reviewed computer science program with no lectures or hand-holding. Learning by building from scratch finally made engineering click: I built a Unix shell in C, an HTTP/1.1 web server in C++98, multi-container Docker infrastructure, and led a 5-person team on our full-stack capstone. During those same two years, I joined 11 hackathons (5 podiums), which taught me how to define a real problem, cut scope to an MVP, and pitch under pressure. On the side, coaching swimming taught me how to break concepts down step by step, and leading IB international school fieldwork trips with Big Ocean Dive showed me how hands-on experiential learning makes ideas stick. Both carried straight into co-creating 42KL's 4-week K-Youth Data & AI program and running Git workshops across two cohorts.
+    Instead of jumping straight into a degree, I spent two years at 42 Kuala Lumpur, a zero-teacher, peer-reviewed computer science program with no lectures or hand-holding. Learning by building from scratch finally made engineering click: I built a Unix shell in C, an HTTP/1.1 web server in C++98, multi-container Docker infrastructure, and led a 5-person team on our full-stack capstone. During those same two years, I joined 9 hackathons and placed in 6 of them (including 1 Champion and three 2nd-place finishes), which taught me how to define a real problem, cut scope to an MVP, and pitch under pressure. On the side, coaching swimming taught me how to break concepts down step by step, and leading IB international school fieldwork trips with Big Ocean Dive showed me how hands-on experiential learning makes ideas stick. Both carried straight into co-creating 42KL's 4-week K-Youth Data & AI program and running Git workshops across two cohorts.
 
     On my last contract with ALPHV Technologies, I worked as a Forward Deployed Engineer on a SAP-to-Dynamics 365 F&O migration for a multinational brewing group across 3 legal entities in Malaysia and Singapore. I owned 36 of 96 entity types (about 108 workloads), walked the physical warehouse to reconcile inventory data, and built a modular Power Query framework adopted across 90+ workbooks that cut complex refreshes from 40 minutes to 10 on IT-restricted laptops.
 
@@ -434,8 +434,8 @@ projects:
       42 Core Program capstone: a secure social and Q&A platform for the 42 Network. As Tech Lead, designed repository structure, multi-service boundaries (Next.js, Go, Quarkus, FastAPI), and standardized 4 dev environments with Docker Compose. Built and owned the real-time SSE chat backend in Go (SSE + HTTP POST over WebSockets, contract-first OpenAPI with oapi-codegen, sqlc typed SQL over PostgreSQL, transactional friendship state machine) and the Next.js/Zustand chat & friends UI (~2.6k lines). Authored 52/61 commits to services/chat and was top contributor overall (~198/554 commits).
 
   - name: "AmDash — Data Quality Stewardship Platform"
-    start_date: "2025"
-    end_date: "2025"
+    start_date: "2025-07"
+    end_date: "2025-08"
     category: "Data Governance & Analytics"
     award: "42 × AmBank HackLab — Top 5 Finalist"
     repo_url: "https://github.com/colin-woon/ambank_hackathon_2025"
@@ -444,11 +444,12 @@ projects:
     featured_on_github: true
     stack:
       - "Next.js"
+      - "TypeScript"
       - "FastAPI"
+      - "ChromaDB"
       - "Firebase"
-      - "Vector Search"
     description: |
-      Data quality issue tracker for data stewardship teams, with an analytics dashboard, root-cause workflows, and vector search to catch duplicate defect reports.
+      Data quality issue tracker for data stewardship teams, with an analytics dashboard (impact-vs-effort, RCA, urgent follow-ups), root-cause workflows, and ChromaDB vector search to catch duplicate defect reports. Built the Next.js analytics dashboards, issue tracking views, and Firestore seed data (77/213 commits).
 
   - name: "Inception — Multi-Container Docker Infrastructure"
     start_date: "2026-02"
@@ -474,7 +475,7 @@ projects:
     end_date: "2025-09"
     category: "AI & Hackathon"
     award: "UST Malaysia D3CODE 24-Hr Regional Hackathon — Champion & Global Finalist"
-    repo_url: "https://github.com/colin-woon"
+    repo_url: "https://github.com/colin-woon/ust_d3code_2025"
     show_on_linkedin: false
     show_on_portfolio: false
     featured_on_github: true
@@ -483,25 +484,27 @@ projects:
       - "PennyLane"
       - "Flask"
       - "React"
+      - "TypeScript"
     description: |
-      Quantum-hybrid AI model for deepfake audio detection built in 24 hours; won Regional Champion at UST Malaysia D3CODE and advanced to the Global Finals.
+      Two-person 24-hour build: quantum-hybrid deepfake audio detector (4-qubit PennyLane VQC on a PyTorch 1D CNN) that matched a classical CNN at 98.33% test accuracy with 89.2% fewer trainable parameters (8,656 vs. 80,321). Authored the ML training pipeline, Flask model integration, and React comparison UI (36/64 commits); won Malaysia Regional Champion and reached Global Finals.
 
   - name: "IOTIX — Anti-Scalping Verified Ticketing"
     start_date: "2025-07"
     end_date: "2025-07"
     category: "Web3 & Identity"
     award: "IOTA Hackathon Malaysia — 2nd Place"
-    repo_url: "https://github.com/colin-woon"
+    repo_url: "https://github.com/jquan18/IOTIX"
     show_on_linkedin: false
     show_on_portfolio: false
     featured_on_github: false
     stack:
       - "IOTA"
       - "Move"
+      - "React"
       - "AWS Rekognition"
       - "Supabase"
     description: |
-      Anti-scalping ticketing prototype binding event tickets to verified identities using facial recognition and IOTA Move smart contracts.
+      Anti-scalping ticketing prototype binding Dual-NFT tickets to biometric-verified Decentralized Identifiers (DIDs) via AWS Rekognition and IOTA Move smart contracts. Contributed frontend landing/auth UI, pair-programmed on integration, and led product scope and pitching; placed 2nd at Malaysia Blockchain Week.
 
   - name: "LibQT — HMM Quantitative Trading Backtester"
     start_date: "2025-04"
@@ -516,40 +519,46 @@ projects:
       - "Python"
       - "Pandas"
       - "Hidden Markov Models"
+      - "cybotrade.rs"
     description: |
-      Beginner-friendly quantitative trading backtesting framework using Hidden Markov Models on on-chain market data.
+      Primary author (35/38 commits) of a Python quantitative trading backtesting framework using Hidden Markov Models on on-chain crypto data (CryptoQuant, Glassnode, Coinglass via cybotrade.rs), with automated feature selection, AIC/BIC state tuning, permutation tests, and stability checks.
 
   - name: "Databaes — Private Blockchain Document Sharing"
     start_date: "2025-01"
     end_date: "2025-01"
     category: "Web3 & Security"
     award: "GodamLah! Hackathon (Datasonic) — 2nd Place"
-    repo_url: "https://github.com/colin-woon"
+    repo_url: "https://github.com/jquan18/Databaes"
     show_on_linkedin: false
     show_on_portfolio: false
     featured_on_github: false
     stack:
       - "Hyperledger Fabric"
       - "IPFS"
-      - "Next.js"
-      - "MongoDB"
+      - "Shamir Secret Sharing"
+      - "Node.js"
+      - "Express"
     description: |
-      Private blockchain secure document sharing prototype built in 48 hours using Hyperledger Fabric and IPFS.
+      Permissioned document-sharing prototype combining Hyperledger Fabric, IPFS, AES-256-CBC encryption, and k-of-n Shamir Secret Sharing so no single server can decrypt shared files. Led product scope, pair-programming, and pitching; placed 2nd out of 557 entrants (10 finalists).
 
   - name: "DermaDAO — Quadratic Funding Charity Platform"
     start_date: "2025-04"
     end_date: "2025-04"
     category: "Web3 & Fintech"
     award: "USM Varsity Hackathon — 5th Place"
-    repo_url: "https://github.com/colin-woon"
+    repo_url: "https://github.com/jquan18/dermaDAO-VHack25"
     show_on_linkedin: false
     show_on_portfolio: false
     featured_on_github: false
     stack:
-      - "Blockchain"
-      - "Quadratic Funding"
+      - "Next.js"
+      - "TypeScript"
+      - "Solidity"
+      - "Scroll L2"
+      - "ERC-4337"
+      - "PostgreSQL"
     description: |
-      Transparent charity funding platform using quadratic funding; finished 5th out of ~300 teams and was the only Blockchain & Fintech project in the Top 10.
+      Transparent charity funding platform using quadratic funding and ERC-4337 account abstraction on Scroll L2. Built the preliminary Next.js full-stack app, ethers.js contract integration, and API routes (58/61 commits) plus the finals corporate funding pool and charity dashboards (38/78 commits); finished 5th out of ~300 teams.
 
   - name: "HTTP/1.1 Web Server in C++98"
     start_date: "2025-11"
