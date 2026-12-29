@@ -14,6 +14,39 @@ PROFILE_PATH = REPO_ROOT / "profile.yaml"
 
 DEVICON_BASE = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons"
 
+ABBREVIATIONS = (
+    "vs.", "e.g.", "i.e.", "etc.", "mr.", "ms.", "dr.", "jr.", "sr.", "inc.", "ltd.", "no.", "fig.",
+)
+
+
+def extract_first_sentence(text: str) -> str:
+    """Return the first sentence without splitting inside parentheses or on abbreviations."""
+    s = " ".join((text or "").strip().split())
+    if not s:
+        return ""
+    depth = 0
+    for i, ch in enumerate(s):
+        if ch in "([":
+            depth += 1
+        elif ch in ")]" and depth > 0:
+            depth -= 1
+        elif ch in ".!?" and depth == 0:
+            if i + 1 == len(s) or s[i + 1] == " ":
+                prefix = s[: i + 1].lower()
+                if ch == "." and any(prefix.endswith(abbr) for abbr in ABBREVIATIONS):
+                    continue
+                return s[: i + 1]
+    return s.rstrip(".") + "."
+
+
+def resolve_project_url(proj: dict, portfolio_url: str, fallback_url: str) -> str:
+    raw = str(proj.get("blog_url") or proj.get("repo_url") or proj.get("url") or fallback_url).strip()
+    if raw.startswith("#/"):
+        return f"{portfolio_url.rstrip('/')}/{raw}"
+    if raw.startswith("/"):
+        return f"{portfolio_url.rstrip('/')}{raw}"
+    return raw
+
 
 def resolve_skill_icon_url(item: dict) -> str | None:
     if item.get("icon_url"):
@@ -199,8 +232,8 @@ def render_readme_md(data: dict) -> str:
     ]
 
     for proj in featured_projects:
-        url = proj.get("blog_url") or proj.get("repo_url") or proj.get("url") or p["contact"]["github"]
-        first_sentence = (proj.get("description") or "").strip().split(". ")[0].rstrip(".") + "."
+        url = resolve_project_url(proj, p["contact"]["portfolio"], p["contact"]["github"])
+        first_sentence = extract_first_sentence(proj.get("description") or "")
         stack = ", ".join(proj.get("stack", [])[:4])
         lines.append(f"- **[{proj['name']}]({url})** (`{stack}`) — {first_sentence}")
 
