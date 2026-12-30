@@ -48,13 +48,15 @@ profile:
   about: |
     I like work where I can talk to the people actually using a system, see where their process slows down, and build the fix myself.
 
-    I didn't take a straight path into engineering. I did my IT diploma in Data Informatics during COVID online classes, found lectures hard to learn from, and leaned into F&B instead. At a 5-outlet F&B group, I went from part-timer to full-time to management as the key purchaser. When we set up new outlets, I sourced the bar corner items, planned the layout and service flow, calibrated the coffee machines and espresso, trained the baristas, and tracked daily outlet costs and profits across SQL Accounting, Dinlr POS, and Google Sheets. By 21, I was sitting right in the middle of suppliers and store operations keeping stock moving whenever things got tight, which made me realize I wanted to go back to tech and fix operational bottlenecks with actual systems.
+    I didn't take a straight path into engineering. I did my IT diploma in Data Informatics during COVID online classes, found lectures hard to learn from, and leaned into F&B instead. At a 5-outlet F&B group, I went from part-timer to management as the key purchaser — setting up new-outlet bar layouts and service flow, calibrating coffee machines, training baristas, and tracking daily outlet costs and profits across SQL Accounting, Dinlr POS, and Google Sheets. Sitting between suppliers and store operations made me want to return to tech and fix bottlenecks with real systems.
 
-    Instead of jumping straight into a degree, I spent two years at 42 Kuala Lumpur, a zero-teacher, peer-reviewed computer science program with no lectures or hand-holding. Learning by building from scratch finally made engineering click: I built a Unix shell in C, an HTTP/1.1 web server in C++98, multi-container Docker infrastructure, and led a 5-person team on our full-stack capstone. During those same two years, I joined 9 hackathons and placed in 6 of them (including 1 Champion and three 2nd-place finishes), which taught me how to define a real problem, cut scope to an MVP, and pitch under pressure. On the side, coaching swimming taught me how to break concepts down step by step, and leading IB international school fieldwork trips with Big Ocean Dive showed me how hands-on experiential learning makes ideas stick. Both carried straight into co-creating 42KL's 4-week K-Youth Data & AI program and running Git workshops across two cohorts.
+    Instead of jumping straight into a degree, I spent two years at 42 Kuala Lumpur, a zero-teacher, peer-reviewed CS program. Learning by building from scratch made engineering click: I built a Unix shell in C, an HTTP/1.1 server in C++98, multi-container Docker infrastructure, and led a 5-person team on our full-stack capstone. Along the way, I placed in 6 of 9 hackathons (1 Champion, three 2nd-place finishes), coached swimming, led IB fieldwork trips with Big Ocean Dive, and co-created 42KL's 4-week K-Youth Data & AI program.
 
-    On my last contract with ALPHV Technologies, I worked as a Forward Deployed Engineer on a SAP-to-Dynamics 365 F&O migration for a multinational brewing group across 3 legal entities in Malaysia and Singapore. I owned 36 of 96 entity types (about 108 workloads), walked the physical warehouse to reconcile inventory data, and built a modular Power Query framework adopted across 90+ workbooks that cut complex refreshes from 40 minutes to 10 on IT-restricted laptops.
+    On my last contract with ALPHV Technologies, I worked as a Forward Deployed Engineer on a SAP-to-Dynamics 365 F&O migration for a multinational brewing group across 3 MY/SG legal entities. I owned 36 of 96 entity types (~108 workloads), reconciled physical warehouse inventory against system data, and built a modular Power Query framework across 90+ workbooks that cut complex refreshes from 40 minutes to 10 on IT-restricted laptops.
 
-    I am starting a part-time BIT (Hons) in Business Analytics at OUM in January 2027, and I am looking for Forward Deployed, Product Engineering, Analytics Engineering, or Technical Implementation roles in Malaysia or GMT+8 remote.
+    Across my recent engineering work (including brain2, a live Cloudflare Workers MCP server), I operate an AI-native delivery workflow: writing repo-level AGENTS.md guardrails and topic-scoped _skill.md context, enforcing PR-only agent delivery with human diff review (rejecting off-spec code), and gating every merge behind automated tests, linting, and typechecks.
+
+    I am pursuing a part-time BIT (Hons) in Business Analytics at OUM and looking for Forward Deployed, Applied AI, Product, or Analytics Engineering roles in Malaysia or GMT+8 remote.
 
 # LinkedIn "Featured" section
 featured:
@@ -410,7 +412,7 @@ projects:
       - "Biome"
       - "GitHub Actions"
     description: |
-      Live personal remote MCP memory server deployed on Cloudflare Workers with D1 (SQLite), used daily across Claude, ChatGPT, and Gemini. Shipped across phased PRs using an AI-native engineering workflow backed by repo-level AGENTS.md guardrails, Biome/TypeScript checks, human-reviewed PRs, and automated Vitest integration tests covering OAuth allowlist authorization, FTS5 search, if_version optimistic concurrency conflicts, and async GitHub backup retries (15-minute cron, per-path sync locks, Conventional Commit logs). Uses plain Markdown, SQLite FTS5, and topic-scoped _skill.md files so coding agents load concise, verifiable context without embeddings or LLM extraction.
+      Live personal remote MCP memory server deployed on Cloudflare Workers with D1 (SQLite), used daily across Claude, ChatGPT, and Gemini (measured 404 ms end-to-end list_memories, 49 ms tools/list). Designed and operated with an AI-native engineering workflow: authored repo-level AGENTS.md guardrails (protected main, additive-only D1 migrations, zero-secret rules), custom Conventional Commit validation (check-commit-msg.mjs), and a single verification gate (tsc --noEmit, Biome lint, Vitest) enforced by Cloudflare Workers Builds before auto-deploy. Built 5 Vitest suites (store, paths, sync, text, commits) covering path validation, FTS5 search, if_version optimistic concurrency conflicts (caught and recovered a real parallel-agent race condition in production), per-path sync locks, and 15-minute cron GitHub backup retries. Structured storage as plain Markdown with root /_index.md and topic-scoped _skill.md files so multiple AI agents load deterministic, version-checked context without embeddings or LLM extraction.
 
   - name: "ft_transcendence — 42 Overflow"
     start_date: "2026-02"
@@ -610,7 +612,7 @@ projects:
       - "GitHub Actions"
       - "GitHub Pages"
     description: |
-      Personal portfolio and technical blog deployed via GitHub Actions CI/CD to GitHub Pages, consuming profile.yaml as its Single Source of Truth. Maintained through a human-reviewed AI-agent PR workflow with ESLint, TypeScript, and Vite build verification gates, rejecting off-spec agent diffs before merge.
+      Personal portfolio and technical blog deployed via GitHub Actions CI/CD to GitHub Pages, consuming profile.yaml as its Single Source of Truth (validated by automated Python checks in validate_profile.py for character limits, date integrity, and privacy rules). Maintained through a human-in-the-loop AI-agent PR workflow: agents branch and open PRs (never merge), every diff is reviewed and off-spec agent implementations are discarded before merge, and every change is gated by ESLint, TypeScript (tsc -b), and Vite production builds.
 
 # LinkedIn "Honors & Awards" + Portfolio Hackathons section
 honors_and_awards:
@@ -713,11 +715,11 @@ skills:
       asset_key: "antigravity"
       devicon: "antigravity/antigravity-original.svg"
   top:
-    - "Data Transformation"
+    - "Data Transformation & Migration"
     - "Dynamics 365 Finance & Operations"
+    - "Python, SQL & TypeScript"
+    - "AI-Native Engineering (MCP, AGENTS.md, CI Gates)"
     - "Root Cause Analysis"
-    - "Power Query (M)"
-    - "SQL & Python"
   data:
     - "Microsoft Excel (Power Query, Pivot Tables, Lookups)"
     - "Power Query (M)"

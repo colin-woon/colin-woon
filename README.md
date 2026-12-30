@@ -10,7 +10,7 @@
 
 ### Featured Builds
 
-- **[Brain2 — Cross-AI Remote MCP Server](https://colin-woon.github.io/portfolio-website/#/blog/brain2-mcp)** (`TypeScript, Cloudflare Workers, Cloudflare D1 (SQLite FTS5), OAuth 2.0`) — Live personal remote MCP memory server deployed on Cloudflare Workers with D1 (SQLite), used daily across Claude, ChatGPT, and Gemini.
+- **[Brain2 — Cross-AI Remote MCP Server](https://colin-woon.github.io/portfolio-website/#/blog/brain2-mcp)** (`TypeScript, Cloudflare Workers, Cloudflare D1 (SQLite FTS5), OAuth 2.0`) — Live personal remote MCP memory server deployed on Cloudflare Workers with D1 (SQLite), used daily across Claude, ChatGPT, and Gemini (measured 404 ms end-to-end list_memories, 49 ms tools/list).
 - **[ft_transcendence — 42 Overflow](https://github.com/colin-woon/7.0_ft_transcendence)** (`Go, Next.js, React, TypeScript`) — 42 Core Program capstone: a secure social and Q&A platform for the 42 Network.
 - **[AmDash — Data Quality Stewardship Platform](https://github.com/colin-woon/ambank_hackathon_2025)** (`Next.js, TypeScript, FastAPI, ChromaDB`) — Data quality issue tracker for data stewardship teams, with an analytics dashboard (impact-vs-effort, RCA, urgent follow-ups), root-cause workflows, and ChromaDB vector search to catch duplicate defect reports.
 - **[QuantumBaes — Quantum-Hybrid Deepfake Audio Detector](https://github.com/colin-woon/ust_d3code_2025)** (`PyTorch, PennyLane, Flask, React`) — Two-person 24-hour build: quantum-hybrid deepfake audio detector (4-qubit PennyLane VQC on a PyTorch 1D CNN) that matched a classical CNN at 98.33% test accuracy with 89.2% fewer trainable parameters (8,656 vs. 80,321).
