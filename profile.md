@@ -15,19 +15,19 @@ Forward Deployed & Product Engineer. I look at how teams work, find where the pr
 - **GitHub:** https://github.com/colin-woon
 - **LinkedIn:** https://www.linkedin.com/in/colin-woon
 
-## About (2227 / 2,600 chars)
+## About (1902 / 2,600 chars)
 
-I like work where I can talk to the people actually using a system, see where their process slows down, and build the fix myself.
+I like work where I sit between business users and engineering, figure out where a workflow is breaking, and fix it with data, product changes, or AI.
 
-I didn't take a straight path into engineering. I did my IT diploma in Data Informatics during COVID online classes, found lectures hard to learn from, and leaned into F&B instead. At a 5-outlet F&B group, I went from part-timer to management as the key purchaser — setting up new-outlet bar layouts and service flow, calibrating coffee machines, training baristas, and tracking daily outlet costs and profits across SQL Accounting, Dinlr POS, and Google Sheets. Sitting between suppliers and store operations made me want to return to tech and fix bottlenecks with real systems.
+On my last contract at ALPHV Technologies, I worked as a Forward Deployed Engineer on a SAP-to-Dynamics 365 F&O migration for a multinational brewing group across 3 MY/SG legal entities. I owned 36 of 96 entity types (~108 workloads) across finance, inventory, and master data, walked the physical warehouse to reconcile stock against system records, and worked between MY/SG business users and Microsoft and partner developers. I also built a modular Power Query framework across 90+ workbooks that cut complex refreshes from 40 minutes to 10 on IT-restricted laptops.
 
-Instead of jumping straight into a degree, I spent two years at 42 Kuala Lumpur, a zero-teacher, peer-reviewed CS program. Learning by building from scratch made engineering click: I built a Unix shell in C, an HTTP/1.1 server in C++98, multi-container Docker infrastructure, and led a 5-person team on our full-stack capstone. Along the way, I placed in 6 of 9 hackathons (1 Champion, three 2nd-place finishes), coached swimming, led IB fieldwork trips with Big Ocean Dive, and co-created 42KL's 4-week K-Youth Data & AI program.
+Before working in tech full-time, I went from part-timer to management as the key purchaser at Memorie Cafe, a 5-outlet F&B group. I set up new-outlet bar layouts and service flow, trained baristas, managed suppliers, and tracked daily outlet costs and profits across SQL Accounting, Dinlr POS, and Google Sheets.
 
-On my last contract with ALPHV Technologies, I worked as a Forward Deployed Engineer on a SAP-to-Dynamics 365 F&O migration for a multinational brewing group across 3 MY/SG legal entities. I owned 36 of 96 entity types (~108 workloads), reconciled physical warehouse inventory against system data, and built a modular Power Query framework across 90+ workbooks that cut complex refreshes from 40 minutes to 10 on IT-restricted laptops.
+To build stronger technical foundations, I spent two years at 42 Kuala Lumpur's peer-reviewed Computer Science program (Level 14), where I led a 5-person team on our full-stack capstone, placed in 6 of 9 hackathons (1 Champion, three 2nd-place finishes), and co-created 42KL's 4-week K-Youth Data & AI program. It lets me read and ship production code and work directly with engineering teams without needing a translator.
 
-Across my recent engineering work (including brain2, a live Cloudflare Workers MCP server), I operate an AI-native delivery workflow: writing repo-level AGENTS.md guardrails and topic-scoped _skill.md context, enforcing PR-only agent delivery with human diff review (rejecting off-spec code), and gating every merge behind automated tests, linting, and typechecks.
+Outside contract work, I build AI tools I use daily, including Brain2, a live Cloudflare Workers MCP server that shares structured memory across Claude, ChatGPT, and Gemini, backed by automated tests and human code review.
 
-I am pursuing a part-time BIT (Hons) in Business Analytics at OUM and looking for Forward Deployed, Applied AI, Product, or Analytics Engineering roles in Malaysia or GMT+8 remote.
+I'm pursuing a part-time BIT (Hons) in Business Analytics at OUM and looking for full-time Forward Deployed, Solutions/Implementation, Technical BA, Associate Product, or Applied AI roles in Malaysia or GMT+8 remote.
 
 ---
 
@@ -193,22 +193,22 @@ Pure Science stream (9 subjects: A+ in Mathematics, Chemistry, Physics, Biology)
 ## Projects
 
 ### Brain2 — Cross-AI Remote MCP Server (Dec 2026) · *[Portfolio]*
-Live personal remote MCP memory server deployed on Cloudflare Workers with D1 (SQLite), used daily across Claude, ChatGPT, and Gemini (measured 404 ms end-to-end list_memories, 49 ms tools/list). Designed and operated with an AI-native engineering workflow: authored repo-level AGENTS.md guardrails (protected main, additive-only D1 migrations, zero-secret rules), custom Conventional Commit validation (check-commit-msg.mjs), and a single verification gate (tsc --noEmit, Biome lint, Vitest) enforced by Cloudflare Workers Builds before auto-deploy. Built 5 Vitest suites (store, paths, sync, text, commits) covering path validation, FTS5 search, if_version optimistic concurrency conflicts (caught and recovered a real parallel-agent race condition in production), per-path sync locks, and 15-minute cron GitHub backup retries. Structured storage as plain Markdown with root /_index.md and topic-scoped _skill.md files so multiple AI agents load deterministic, version-checked context without embeddings or LLM extraction.
+Personal MCP memory server on Cloudflare Workers and D1 (SQLite FTS5) that I use daily to share Markdown memory across Claude, ChatGPT, and Gemini. Spent $0 and uses Github OAuth for sign-ins. Intentionally kept simple.
 
 **Stack:** TypeScript, Cloudflare Workers, Cloudflare D1 (SQLite FTS5), OAuth 2.0, MCP, Vitest, Biome, GitHub Actions
 
 ### ft_transcendence — 42 Overflow (Feb 2026 – May 2026) · *[Portfolio]*
-42 Core Program capstone: a secure social and Q&A platform for the 42 Network. As Tech Lead, designed repository structure, multi-service boundaries (Next.js, Go, Quarkus, FastAPI), and standardized 4 dev environments with Docker Compose. Built and owned the real-time SSE chat backend in Go (SSE + HTTP POST over WebSockets, contract-first OpenAPI with oapi-codegen, sqlc typed SQL over PostgreSQL, transactional friendship state machine) and the Next.js/Zustand chat & friends UI (~2.6k lines). Authored 52/61 commits to services/chat and was top contributor overall (~198/554 commits).
+42 Core Program capstone: a social and Q&A platform built by a 5-person team. As Tech Lead, I set up the multi-service repo (Next.js, Go, Quarkus, FastAPI) and Docker Compose dev setup, then built the Go SSE chat backend and Next.js chat and friends UI (52/61 chat commits, ~198/554 overall).
 
 **Stack:** Go, Next.js, React, TypeScript, PostgreSQL, sqlc, OpenAPI, SSE, Docker Compose
 
 ### AmDash — Data Quality Stewardship Platform (Jul 2025 – Aug 2025) · *[Portfolio]*
-Data quality issue tracker for data stewardship teams, with an analytics dashboard (impact-vs-effort, RCA, urgent follow-ups), root-cause workflows, and ChromaDB vector search to catch duplicate defect reports. Built the Next.js analytics dashboards, issue tracking views, and Firestore seed data (77/213 commits).
+Data quality issue tracker for data stewardship teams, with impact-vs-effort analytics, root-cause workflows, and ChromaDB search to catch duplicate defect reports. I built the Next.js analytics dashboards, issue views, and Firestore seed data (77/213 commits).
 
 **Stack:** Next.js, TypeScript, FastAPI, ChromaDB, Firebase
 
 ### Inception — Multi-Container Docker Infrastructure (Feb 2026) · *[Portfolio]*
-Solo 42KL infrastructure project: built 8 custom Debian/Alpine Dockerfiles orchestrated with Docker Compose on an isolated bridge network — NGINX HTTPS reverse proxy with subdomain routing, WordPress + php-fpm, MariaDB, Redis object cache, Adminer, cAdvisor, and Uptime Kuma, with idempotent PID 1 lifecycles, non-root services, and file-based Docker secrets.
+Solo 42KL infrastructure project: 8 custom Debian and Alpine Dockerfiles orchestrated with Docker Compose on an isolated bridge network, covering an NGINX HTTPS reverse proxy, WordPress, MariaDB, Redis, Adminer, cAdvisor, and Uptime Kuma with non-root services and Docker secrets.
 
 **Stack:** Docker, Docker Compose, Nginx, MariaDB, Redis, TLS 1.2/1.3
 
